@@ -37,6 +37,9 @@ export default function BlogHubPage() {
                 <img
                   src={featuredPost.heroImage}
                   alt={featuredPost.heroImageAlt || featuredPost.title}
+                  width={featuredPost.heroImageWidth || 800}
+                  height={featuredPost.heroImageHeight || 450}
+                  decoding="async"
                   className="w-full h-auto object-cover hover:scale-105 transition-transform duration-300"
                 />
               </Link>
@@ -84,6 +87,10 @@ export default function BlogHubPage() {
                 <img
                   src={post.heroImage}
                   alt={post.heroImageAlt || post.title}
+                  width={post.heroImageWidth || 800}
+                  height={post.heroImageHeight || 450}
+                  loading="lazy"
+                  decoding="async"
                   className="w-full h-56 object-cover hover:scale-105 transition-transform duration-300"
                 />
               </Link>

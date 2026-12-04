@@ -14,7 +14,7 @@ const config = SITE_CONFIGS.ramji5;
 export const metadata: Metadata = {
   metadataBase: new URL('https://ramji247online.com'),
   title: {
-    default: "RAMJI247 | Exclusive High-Roller VIP Lounge & Live Dealer Casino Suite",
+    default: "RAMJI247 | Online Casino, Live Dealer & Sports Exchange",
     template: "%s | RAMJI247",
   },
   description: config.description,
@@ -92,9 +92,17 @@ export default function RootLayout({
         'name': config.name,
         'url': config.domain,
         'logo': `${config.domain}/images/logo.png`,
+        'sameAs': [
+          'https://www.ramji247sport.com/',
+          'https://www.ramji247id.com/',
+          'https://ramji247cricket.live/',
+          'https://ramji247ipl.com/',
+          'https://wa.me/918360750829'
+        ],
         'contactPoint': {
           '@type': 'ContactPoint',
           'telephone': `+91-${config.whatsappNumber}`,
+          'email': 'support@ramji247online.com',
           'contactType': 'vip concierge',
         }
       }
@@ -107,7 +115,7 @@ export default function RootLayout({
         <JsonLd data={jsonLdData} />
       </head>
       <body className="bg-[#0f0307] text-neutral-100 flex flex-col min-h-screen antialiased selection:bg-rose-600 selection:text-white">
-        <LiveTicker badgeText="RAMJI5 VIP CLUB" />
+        <LiveTicker badgeText="RAMJI247 VIP CLUB" />
         <Navbar 
           siteName={config.name} 
           brandNumber={config.brandNumber}

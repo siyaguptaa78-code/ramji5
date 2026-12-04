@@ -29,27 +29,27 @@ export const Navbar: React.FC<NavbarProps> = ({
   const [ctaModalOpen, setCtaModalOpen] = useState(false);
 
   const navLinks = [
-    { label: 'Exchange & Sports', href: '/sports', icon: Trophy },
+    { label: 'Sports', href: '/sports', icon: Trophy },
     { label: 'Live In-Play', href: '/sports#live', icon: Flame, isHot: true },
-    { label: 'Live Casino', href: '/casino', icon: Gamepad2 },
-    { label: 'Crash / Aviator', href: '/casino#crash', icon: Sparkles },
-    { label: 'VIP Promotions', href: '/promotions', icon: Shield },
-    { label: 'Blog & Insights', href: '/blog', icon: BookOpen },
-    { label: 'Contact & WhatsApp', href: '/contact', icon: PhoneCall },
+    { label: 'Casino', href: '/casino', icon: Gamepad2 },
+    { label: 'Aviator', href: '/casino#crash', icon: Sparkles },
+    { label: 'Promotions', href: '/promotions', icon: Shield },
+    { label: 'Blog', href: '/blog', icon: BookOpen },
+    { label: 'Contact', href: '/contact', icon: PhoneCall },
   ];
 
   return (
     <>
       <header className="sticky top-0 z-40 w-full bg-neutral-950/90 border-b border-white/10 backdrop-blur-md">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="flex items-center justify-between h-16 sm:h-20">
+          <div className="flex items-center justify-between gap-3 xl:gap-4 h-16 sm:h-20">
             {/* Logo Section */}
-            <div className="flex items-center gap-3">
+            <div className="flex items-center gap-2 shrink-0">
               <HeaderLogo siteName={siteName} brandNumber={brandNumber} />
             </div>
 
             {/* Desktop Navigation Links */}
-            <nav className="hidden lg:flex items-center gap-1 xl:gap-2" aria-label="Main Navigation">
+            <nav className="hidden lg:flex items-center gap-1 xl:gap-1.5 min-w-0" aria-label="Main Navigation">
               {navLinks.map((item) => {
                 const isActive = pathname === item.href || (item.href !== '/' && pathname.startsWith(item.href) && !item.href.includes('#'));
                 const Icon = item.icon;
@@ -57,7 +57,7 @@ export const Navbar: React.FC<NavbarProps> = ({
                   <Link
                     key={item.label}
                     href={item.href}
-                    className={`flex items-center gap-1.5 px-3 py-2 rounded-lg text-xs font-semibold tracking-wide transition-all ${
+                    className={`flex items-center gap-1.5 px-2.5 xl:px-3 py-2 rounded-lg text-xs font-semibold tracking-wide whitespace-nowrap transition-all ${
                       isActive
                         ? 'text-white bg-white/10 border border-white/10 shadow-inner'
                         : 'text-neutral-300 hover:text-white hover:bg-white/5'
@@ -76,7 +76,7 @@ export const Navbar: React.FC<NavbarProps> = ({
             </nav>
 
             {/* Desktop Action Buttons */}
-            <div className="hidden sm:flex items-center gap-2.5">
+            <div className="hidden lg:flex items-center gap-2 shrink-0">
               <button
                 onClick={() => setCtaModalOpen(true)}
                 className="px-3.5 py-2 text-xs font-bold rounded-lg border border-neutral-700 bg-neutral-900/90 hover:bg-neutral-800 text-neutral-200 hover:text-white transition-colors"
@@ -94,7 +94,7 @@ export const Navbar: React.FC<NavbarProps> = ({
             </div>
 
             {/* Mobile Menu Hamburger */}
-            <div className="flex sm:hidden items-center gap-2">
+            <div className="flex lg:hidden items-center gap-2 shrink-0">
               <button
                 onClick={() => setCtaModalOpen(true)}
                 className="px-2.5 py-1.5 text-[11px] font-bold rounded-md bg-emerald-500 text-white flex items-center gap-1"
@@ -116,7 +116,7 @@ export const Navbar: React.FC<NavbarProps> = ({
 
         {/* Mobile Navigation Drawer */}
         {mobileMenuOpen && (
-          <div className="sm:hidden border-t border-neutral-800 bg-neutral-950 px-4 pt-3 pb-6 space-y-2 animate-fadeIn">
+          <div className="lg:hidden border-t border-neutral-800 bg-neutral-950 px-4 pt-3 pb-6 space-y-2 animate-fadeIn">
             <div className="py-2 px-3 rounded-lg bg-neutral-900 border border-neutral-800 mb-3 flex items-center justify-between text-xs">
               <span className="text-neutral-400">Official WhatsApp:</span>
               <a 
@@ -139,7 +139,7 @@ export const Navbar: React.FC<NavbarProps> = ({
                   onClick={() => setMobileMenuOpen(false)}
                   className="flex items-center justify-between p-3 rounded-xl text-neutral-200 hover:text-white hover:bg-neutral-900 text-sm font-medium transition-colors"
                 >
-                  <div className="flex items-center gap-3">
+                  <div className="flex items-center gap-2 shrink-0">
                     <Icon size={18} className="text-amber-400" />
                     <span>{item.label}</span>
                   </div>

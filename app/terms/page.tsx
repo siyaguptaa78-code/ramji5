@@ -6,12 +6,12 @@ const config = SITE_CONFIGS.ramji5;
 export default function TermsPage() {
   return (
     <div className="max-w-4xl mx-auto px-4 sm:px-6 py-8">
-      <Breadcrumb items={[{ label: 'Terms of Service & User Guidelines' }]} />
+      <Breadcrumb items={[{ label: 'Terms and Conditions' }]} />
 
       <h1 className="text-3xl font-extrabold text-white mt-6 mb-4">
-        Terms of Service & Informational Guidelines
+        Terms and Conditions
       </h1>
-      <p className="text-xs text-neutral-400 mb-8">Last Updated: November 2026</p>
+      <p className="text-xs text-neutral-400 mb-8">Last Updated: December 2026</p>
 
       <div className="space-y-6 text-xs sm:text-sm text-neutral-300 leading-relaxed">
         <section className="bg-neutral-900/60 p-6 rounded-xl border border-neutral-800 space-y-2">

@@ -12,6 +12,8 @@ export interface BlogPost {
   heroImage: string;
   heroImageAlt?: string;
   heroImageCaption?: string;
+  heroImageWidth?: number;
+  heroImageHeight?: number;
   summary: string;
   tableOfContents: { id: string; label: string }[];
   faqs: { q: string; a: string }[];
@@ -19,6 +21,281 @@ export interface BlogPost {
 }
 
 export const RAMJI5_BLOG_POSTS: BlogPost[] = [
+  {
+    slug: 'shubman-gill-india-new-zealand-test-series-draw-december-2026',
+    title: "Shubman Gill Sees Room to Improve After India's 0-0 Test Series Draw in New Zealand",
+    shortTitle: "Shubman Gill on India's 0-0 NZ Test Draw",
+    metaTitle: "Shubman Gill on India's New Zealand Test Series Draw | Ramji247 Online",
+    metaDescription: "Shubman Gill says India dominated much of the New Zealand Test series but still has room to improve. Here are the captain's key takeaways.",
+    category: "Daily Sports Update",
+    readTime: "2 Min Read",
+    publishedDate: "2 December 2026",
+    isoDate: "2026-12-02T00:00:00+05:30",
+    author: "RAMJI247 Sports Editorial Desk",
+    heroImage: '/images/blog/ramji247online-com-02-dec-2026.webp',
+    heroImageAlt: "Illustrative image of an Indian cricket team captain addressing teammates in a dressing-room meeting",
+    heroImageCaption: "Illustrative AI-generated image for editorial context; not an actual event photograph.",
+    heroImageWidth: 306,
+    heroImageHeight: 174,
+    summary: "Captain Shubman Gill said India were on top for seven of nine days during their 0-0 Test series draw in New Zealand, praising Akash Deep and Dhruv Jurel while noting the team must finish sessions stronger.",
+    tableOfContents: [
+      { id: "gills-honest-reading", label: "Gill's honest reading of the series" },
+      { id: "two-players-praise", label: "Two players earned special praise" },
+      { id: "draw-not-win", label: "A draw is not the same as a series win" },
+      { id: "what-india-take-forward", label: "What India must take forward" },
+      { id: "quick-takeaway", label: "The quick takeaway" },
+      { id: "sources", label: "Sources" }
+    ],
+    faqs: [],
+    contentHtml: `
+      <h2 id="gills-honest-reading">Gill's honest reading of the series</h2>
+      <p>Gill said India were on top for seven of the nine days of cricket. At the same time, he admitted the side could have pushed harder with the bat, ball and in the field. That balance between confidence and self-criticism was the strongest part of his post-series message.</p>
+      <h2 id="two-players-praise">Two players earned special praise</h2>
+      <p>The captain highlighted Akash Deep and Dhruv Jurel as India's impact players. Both, he said, stepped up when the team needed them. Their contributions underline why squad depth matters during demanding overseas tours.</p>
+      <h2 id="draw-not-win">A draw is not the same as a series win</h2>
+      <p>The final Test ended in a draw after rain disrupted the closing stages. India had reached 150/1 while chasing 418, with nine wickets still in hand. The result prevented a defeat, but it also meant India could not turn promising positions into a series victory.</p>
+      <h2 id="what-india-take-forward">What India must take forward</h2>
+      <p>The next step is simple to describe and difficult to deliver: finish sessions better. Strong starts need to become bigger totals, pressure needs to become wickets, and good fielding spells need to last for longer. Those small improvements can decide tight Test matches.</p>
+      <h2 id="quick-takeaway">The quick takeaway</h2>
+      <p>Gill's comments show a team that knows its potential but is not satisfied with the result. For India, the real test will be turning those lessons into wins in the next assignments.</p>
+
+      <h2 id="sources">Sources</h2>
+      <ul>
+        <li>The Times of India – Gill reflects on the drawn series: <a href="https://timesofindia.indiatimes.com/sports/cricket/india-vs-new-zealand/we-dominated-7-out-of-9-days-shubman-gill-on-indias-drawn-test-series-against-new-zealand/articleshow/136330383.cms" target="_blank" rel="noopener noreferrer" class="text-rose-400 hover:underline">timesofindia.indiatimes.com</a></li>
+        <li>The Indian Express – Gill's dressing-room message: <a href="https://indianexpress.com/article/sports/cricket/shubman-gill-india-new-zealand-couldve-pushed-more-dressing-room-10988261/" target="_blank" rel="noopener noreferrer" class="text-rose-400 hover:underline">indianexpress.com</a></li>
+      </ul>
+      <p class="text-xs text-neutral-400 italic mt-6 pt-4 border-t border-white/10">
+        Editorial note: Prepared on 2 December 2026 from cited reporting. Illustrative editorial image used for context.
+      </p>
+    `
+  },
+  {
+    slug: 'gukesh-sindarov-game-6-result-2026-world-championship',
+    title: "Gukesh Falls 2–4 Behind Sindarov After Second Straight Defeat in World Championship",
+    shortTitle: "Gukesh Falls 2–4 Behind Sindarov (Game 6)",
+    metaTitle: "Gukesh Falls 2–4 Behind Sindarov After Second Straight Defeat in World Championship",
+    metaDescription: "Gukesh lost Game 6 to Javokhir Sindarov after 25 moves and now trails 4-2 in the 14-game World Championship match. Here are the key moments.",
+    category: "Daily Sports Editorial",
+    readTime: "2 Min Read",
+    publishedDate: "1 December 2026",
+    isoDate: "2026-12-01T00:00:00+05:30",
+    author: "RAMJI247 Sports Editorial Desk",
+    heroImage: '/images/blog/ramji247online-com-01-dec-2026.webp',
+    heroImageAlt: "Two grandmasters studying a chessboard during a tense world championship match",
+    heroImageCaption: "Javokhir Sindarov has moved two points ahead after winning back-to-back games against Gukesh.",
+    heroImageWidth: 528,
+    heroImageHeight: 500,
+    summary: "Defending champion D Gukesh resigned after 25 moves with White in Game 6 against Javokhir Sindarov following the challenger's move-13 rook sacrifice (13...Rxf3), leaving Sindarov ahead 4-2.",
+    tableOfContents: [
+      { id: "difficult-24-hours", label: "A difficult 24 hours for the defending champion" },
+      { id: "rook-sacrifice", label: "The rook sacrifice that changed the game" },
+      { id: "why-score-matters", label: "Why the score matters" },
+      { id: "quick-match-update", label: "Quick match update" },
+      { id: "takeaway", label: "The takeaway" },
+      { id: "sources", label: "Sources" }
+    ],
+    faqs: [],
+    contentHtml: `
+      <h2 id="difficult-24-hours">A difficult 24 hours for the defending champion</h2>
+      <p>India's D Gukesh is facing a serious challenge in his World Championship title defence after losing Game 6 to Uzbekistan's Javokhir Sindarov on December 1.</p>
+      <p>Gukesh resigned after 25 moves while playing with the white pieces. The defeat followed his Game 5 loss, leaving Sindarov with a 4-2 lead in the 14-game match.</p>
+      <h2 id="rook-sacrifice">The rook sacrifice that changed the game</h2>
+      <p>The decisive tactical moment came on move 13, when Sindarov played 13...Rxf3, sacrificing a rook to remove Gukesh's knight and open attacking possibilities.</p>
+      <p>The move was not part of Sindarov's prepared line, according to his post-game comments. He spotted the idea over the board and backed it with accurate play.</p>
+      <h2 id="why-score-matters">Why the score matters</h2>
+      <p>The first player to reach 7.5 points will become world champion. With Sindarov leading 4-2, Gukesh needs to recover two points before the match reaches its final stages.</p>
+      <p>There are still eight games remaining, so the contest is not decided. But the Indian champion now needs a strong response to stop the momentum shifting further.</p>
+      <h2 id="quick-match-update">Quick match update</h2>
+      <ul>
+        <li><strong>Match:</strong> World Chess Championship 2026.</li>
+        <li><strong>Players:</strong> D Gukesh vs Javokhir Sindarov.</li>
+        <li><strong>After Game 6:</strong> Sindarov leads 4-2.</li>
+        <li><strong>Game 6:</strong> Sindarov won; Gukesh resigned after 25 moves.</li>
+        <li><strong>Next:</strong> Game 7, with Gukesh needing to respond.</li>
+      </ul>
+      <h2 id="takeaway">The takeaway</h2>
+      <p>Two consecutive losses have put Gukesh under pressure, but the match still has games to play. The next round will be crucial for the defending champion's hopes of changing the direction of the contest.</p>
+
+      <h2 id="sources">Sources</h2>
+      <ul>
+        <li>The Indian Express – Game 6 report, 1 December 2026: <a href="https://indianexpress.com/article/sports/chess/gukesh-defence-tatters-javokhir-sindarov-game-6-world-championship-10985572/" target="_blank" rel="noopener noreferrer" class="text-rose-400 hover:underline">indianexpress.com</a></li>
+        <li>The Indian Express – sports updates: <a href="https://indianexpress.com/section/sports/" target="_blank" rel="noopener noreferrer" class="text-rose-400 hover:underline">indianexpress.com/section/sports</a></li>
+      </ul>
+      <p class="text-xs text-neutral-400 italic mt-6 pt-4 border-t border-white/10">
+        Editorial note: Prepared for publication dated 1 December 2026 using reporting available at research time.
+      </p>
+    `
+  },
+  {
+    slug: 'england-australia-4th-t20i-2026-marsh-119-england-win',
+    title: "England Seal T20I Series 3-1 as Mitchell Marsh's 119 Goes in Vain at Sydney",
+    shortTitle: "England Seal T20I Series 3-1 at Sydney",
+    metaTitle: "England Seal T20I Series 3-1 as Mitchell Marsh's 119 Goes in Vain at Sydney",
+    metaDescription: "England beat Australia by seven runs in the fourth T20I at Sydney to take an unbeatable 3-1 lead. Mitchell Marsh hit 119, but Sam Curran and Henry Crocombe swung the match.",
+    category: "Daily Sports Editorial",
+    readTime: "2 Min Read",
+    publishedDate: "29 November 2026",
+    isoDate: "2026-11-29T00:00:00+05:30",
+    author: "RAMJI247 Sports Editorial Desk",
+    heroImage: '/images/blog/ramji247online-com-29-nov-2026.webp',
+    heroImageAlt: "Australia batter playing an attacking shot under floodlights in a T20 cricket match",
+    heroImageCaption: "Mitchell Marsh's 119 kept Australia in the chase, but England held on to win the fourth T20I by seven runs.",
+    heroImageWidth: 510,
+    heroImageHeight: 510,
+    summary: "England clinched the five-match T20I series 3-1 with a seven-run victory at the SCG, defending 181/7 despite Australia captain Mitchell Marsh's 119 off 57 balls.",
+    tableOfContents: [
+      { id: "marsh-chase", label: "Marsh nearly pulled off a remarkable chase" },
+      { id: "curran-steadies", label: "Curran steadies England after early trouble" },
+      { id: "crocombe-delivers", label: "Crocombe delivers at the key moment" },
+      { id: "scorecard-glance", label: "Scorecard at a glance" },
+      { id: "what-happens-next", label: "What happens next?" },
+      { id: "takeaway", label: "The takeaway" },
+      { id: "sources", label: "Sources" }
+    ],
+    faqs: [],
+    contentHtml: `
+      <h2 id="marsh-chase">Marsh nearly pulled off a remarkable chase</h2>
+      <p>England have clinched their five-match T20I series in Australia, taking an unassailable 3-1 lead after a seven-run win in the fourth match at the Sydney Cricket Ground on Sunday, November 29.</p>
+      <p>Australia captain Mitchell Marsh produced a stunning 119 from 57 balls, but his effort was not enough to chase England's 182-run target. Australia finished on 174/7.</p>
+      <h2 id="curran-steadies">Curran steadies England after early trouble</h2>
+      <p>England's innings looked in danger at 32/4 before Sam Curran changed the momentum with an unbeaten 50 from 28 deliveries. His late contribution helped England reach 181/7 in 20 overs.</p>
+      <p>Australia's bowlers had made the early breakthroughs, but England's recovery gave their attack a defendable total.</p>
+      <h2 id="crocombe-delivers">Crocombe delivers at the key moment</h2>
+      <p>Australia needed 12 runs from the final over, but Henry Crocombe kept his nerve. Marsh was dismissed in the last over and Australia ended seven runs short.</p>
+      <p>Crocombe finished with 3/28, while Marsh's 119 became the defining individual performance of a match his team still lost.</p>
+      <h2 id="scorecard-glance">Scorecard at a glance</h2>
+      <ul>
+        <li><strong>England:</strong> 181/7 in 20 overs.</li>
+        <li><strong>Australia:</strong> 174/7 in 20 overs.</li>
+        <li><strong>Result:</strong> England won by 7 runs.</li>
+        <li><strong>Mitchell Marsh:</strong> 119 off 57 balls.</li>
+        <li><strong>Sam Curran:</strong> 50 not out off 28 balls.</li>
+        <li><strong>Henry Crocombe:</strong> 3/28.</li>
+      </ul>
+      <h2 id="what-happens-next">What happens next?</h2>
+      <p>England have already secured the series at 3-1, with one match still to play in Canberra on Wednesday. The final T20I now gives Australia a chance to finish the series on a better note.</p>
+      <h2 id="takeaway">The takeaway</h2>
+      <p>Marsh delivered one of the most explosive knocks of the series, but Curran's late runs and Crocombe's final over made the difference. England leave Sydney with the trophy secured.</p>
+
+      <h2 id="sources">Sources</h2>
+      <ul>
+        <li>Reuters match report, 29 November 2026: <a href="https://www.reuters.com/sports/cricket/england-clinch-t20-series-win-australia-despite-marsh-century-2026-11-29/" target="_blank" rel="noopener noreferrer" class="text-rose-400 hover:underline">reuters.com</a></li>
+        <li>India Today score and match report: <a href="https://www.indiatoday.in/sports/cricket/story/england-vs-australia-4th-t20i-mitchell-marsh-century-england-clinch-series-3049728-2026-11-29" target="_blank" rel="noopener noreferrer" class="text-rose-400 hover:underline">indiatoday.in</a></li>
+        <li>Cricbuzz scorecard: <a href="https://www.cricbuzz.com/live-cricket-scores/151363/vs-australia-2026-11-29-sydney-cricket-ground" target="_blank" rel="noopener noreferrer" class="text-rose-400 hover:underline">cricbuzz.com</a></li>
+      </ul>
+      <p class="text-xs text-neutral-400 italic mt-6 pt-4 border-t border-white/10">
+        Editorial note: Prepared from sources available on 29 November 2026.
+      </p>
+    `
+  },
+  {
+    slug: 'renegades-vs-stars-wbbl-2026-chloe-tryon-17-ball-fifty',
+    title: "Chloe Tryon's 17-Ball Fifty Powers Renegades to DLS Win in WBBL Thriller",
+    shortTitle: "Chloe Tryon's 17-Ball Fifty in WBBL",
+    metaTitle: "Chloe Tryon's 17-Ball Fifty Powers Renegades to DLS Win in WBBL Thriller",
+    metaDescription: "Chloe Tryon smashed 56 not out from 17 balls as Melbourne Renegades Women beat Melbourne Stars Women by five wickets under DLS in the WBBL.",
+    category: "Daily Sports Editorial",
+    readTime: "2 Min Read",
+    publishedDate: "28 November 2026",
+    isoDate: "2026-11-28T00:00:00+05:30",
+    author: "RAMJI247 Sports Editorial Desk",
+    heroImage: '/images/blog/ramji247online-com-28-nov-2026.webp',
+    heroImageAlt: "Women's T20 cricket batter playing an attacking shot under stadium lights",
+    heroImageCaption: "Chloe Tryon's explosive 17-ball 56 helped Melbourne Renegades complete a rain-affected WBBL chase.",
+    heroImageWidth: 510,
+    heroImageHeight: 500,
+    summary: "Chloe Tryon blasted an unbeaten 56 off 17 balls with six fours and four sixes as Melbourne Renegades Women chased 103/5 in 7.5 overs to beat Melbourne Stars Women by five wickets (DLS) at Junction Oval.",
+    tableOfContents: [
+      { id: "tryon-changes-game", label: "Tryon changes the game in a hurry" },
+      { id: "stars-tough-start", label: "Stars had a tough start" },
+      { id: "numbers-mattered", label: "The numbers that mattered" },
+      { id: "why-result-stands-out", label: "Why this result stands out" },
+      { id: "takeaway", label: "The takeaway" },
+      { id: "sources", label: "Sources" }
+    ],
+    faqs: [],
+    contentHtml: `
+      <h2 id="tryon-changes-game">Tryon changes the game in a hurry</h2>
+      <p>Melbourne Renegades Women beat Melbourne Stars Women by five wickets under the Duckworth-Lewis-Stern method at Junction Oval on November 28. The Renegades reached 103/5 in 7.5 overs in the rain-affected contest.</p>
+      <p>Chloe Tryon was the headline act, smashing an unbeaten 56 from only 17 balls, with six fours and four sixes. Her strike rate was above 329.</p>
+      <h2 id="stars-tough-start">Stars had a tough start</h2>
+      <p>Melbourne Stars were 75/0 after 8.5 overs when the match situation moved to the DLS calculation. The shortened contest left little room for a traditional innings build-up.</p>
+      <p>The Renegades made the most of the revised chase, with Tryon turning a tight-looking target into a rapid finish.</p>
+      <h2 id="numbers-mattered">The numbers that mattered</h2>
+      <p>Stars: 75/0 in 8.5 overs. Renegades: 103/5 in 7.5 overs. Result: Renegades won by five wickets (DLS). Chloe Tryon: 56 not out off 17 balls. Rhys McKenna: 2 wickets.</p>
+      <h2 id="why-result-stands-out">Why this result stands out</h2>
+      <p>Rain-affected T20 games can become unpredictable because the target and required rate shift quickly. Tryon's aggressive innings gave the Renegades the momentum they needed.</p>
+      <p>For the Stars, the result will be frustrating after starting without losing a wicket. In DLS matches, readers should always check the revised target and overs alongside the raw scores.</p>
+      <h2 id="takeaway">The takeaway</h2>
+      <p>Tryon's explosive knock was the difference in a fast-moving WBBL contest. The Renegades took the points, while the Stars will look to regroup for their next fixture.</p>
+
+      <h2 id="sources">Sources</h2>
+      <ul>
+        <li>Planet Cricket scorecard: <a href="https://www.planetcricket.com/cricket-live-centre/match-detail/melbourne-renegades-w-vs-melbourne-stars-w/92201/scorecard" target="_blank" rel="noopener noreferrer" class="text-rose-400 hover:underline">planetcricket.com</a></li>
+        <li>Khel Now scorecard: <a href="https://khelnow.com/live-cricket-score/melbourne-renegades-women-vs-melbourne-stars-women-women%27s-big-bash-league-28th-november-2026-at-4-40-am-40337" target="_blank" rel="noopener noreferrer" class="text-rose-400 hover:underline">khelnow.com</a></li>
+      </ul>
+      <p class="text-xs text-neutral-400 italic mt-6 pt-4 border-t border-white/10">
+        Editorial note: Prepared from sources available on 28 November 2026.
+      </p>
+    `
+  },
+  {
+    slug: 'bengal-vs-rajasthan-smat-2026-rajasthan-win',
+    title: "Rajasthan Chase Down Bengal's 157 in 16.4 Overs to Seal Crucial SMAT Win",
+    shortTitle: "Rajasthan Beat Bengal in SMAT 2026",
+    metaTitle: "Rajasthan Chase Down Bengal's 157 in 16.4 Overs to Seal Crucial SMAT Win",
+    metaDescription: "Rajasthan chased Bengal's 157/9 with four wickets in hand, reaching 162/4 in 16.4 overs in their Syed Mushtaq Ali Trophy clash at Wankhede.",
+    category: "Daily Sports Editorial",
+    readTime: "2 Min Read",
+    publishedDate: "26 November 2026",
+    isoDate: "2026-11-26T00:00:00+05:30",
+    author: "RAMJI247 Sports Editorial Desk",
+    heroImage: '/images/blog/ramji247online-com-26-nov-2026.webp',
+    heroImageAlt: "T20 batter playing an attacking shot in a packed cricket stadium",
+    heroImageCaption: "Rajasthan completed a successful chase against Bengal in the Syed Mushtaq Ali Trophy at Wankhede Stadium.",
+    heroImageWidth: 540,
+    heroImageHeight: 455,
+    summary: "Rajasthan defeated Bengal by six wickets at Mumbai's Wankhede Stadium, chasing 157/9 by reaching 162/4 in 16.4 overs after Deepak Chahar and Arafat Khan took three wickets apiece.",
+    tableOfContents: [
+      { id: "rajasthan-chase", label: "Rajasthan finish the chase with 20 balls to spare" },
+      { id: "bengals-innings", label: "Bengal's innings never fully settled" },
+      { id: "group-race", label: "A valuable result in the group race" },
+      { id: "quick-scorecard", label: "Quick scorecard" },
+      { id: "takeaway", label: "The takeaway" },
+      { id: "sources", label: "Sources" }
+    ],
+    faqs: [],
+    contentHtml: `
+      <h2 id="rajasthan-chase">Rajasthan finish the chase with 20 balls to spare</h2>
+      <p>Rajasthan defeated Bengal in their Syed Mushtaq Ali Trophy Elite match at Mumbai's Wankhede Stadium on Thursday, November 26. Bengal finished on 157/9 in 20 overs after losing early wickets.</p>
+      <p>Rajasthan reached 162/4 in 16.4 overs, completing the chase with six wickets in hand and 20 balls remaining.</p>
+      <h2 id="bengals-innings">Bengal's innings never fully settled</h2>
+      <p>Bengal lost early wickets and had to rebuild through the middle overs. Habib Gandhi's 57 not out and Karan Lal's 28 helped the side recover, but the innings ended at 157/9.</p>
+      <p>Deepak Chahar and Arafat Khan took three wickets each for Rajasthan, according to the match scorecard.</p>
+      <h2 id="group-race">A valuable result in the group race</h2>
+      <p>Both teams entered the day level on 16 points in Group A. The winner was set to join Baroda in the knockout places, making the match important in the closing stage of the league phase.</p>
+      <p>The match also began late after Rajasthan's playing kit arrived behind schedule, delaying the toss and start of play.</p>
+      <h2 id="quick-scorecard">Quick scorecard</h2>
+      <ul>
+        <li><strong>Bengal:</strong> 157/9 in 20 overs.</li>
+        <li><strong>Rajasthan:</strong> 162/4 in 16.4 overs.</li>
+        <li><strong>Result:</strong> Rajasthan won by six wickets.</li>
+        <li><strong>Habib Gandhi:</strong> 57 not out; Karan Lal: 28.</li>
+        <li><strong>Deepak Chahar:</strong> 3 wickets; Arafat Khan: 3 wickets.</li>
+      </ul>
+      <h2 id="takeaway">The takeaway</h2>
+      <p>Rajasthan completed a controlled chase after Bengal's recovery effort. Check the official BCCI scorecard for the final group standings and qualification picture.</p>
+
+      <h2 id="sources">Sources</h2>
+      <ul>
+        <li>BCCI match centre: <a href="https://www.bcci.tv/matches/46059fb2-2b67-453d-938c-b025f5f42b4b/More/stats" target="_blank" rel="noopener noreferrer" class="text-rose-400 hover:underline">bcci.tv</a></li>
+        <li>Indian Express report: <a href="https://indianexpress.com/article/sports/cricket/bengal-rajasthan-smat-match-delayed-after-late-arrival-of-kits-10979232/" target="_blank" rel="noopener noreferrer" class="text-rose-400 hover:underline">indianexpress.com</a></li>
+      </ul>
+      <p class="text-xs text-neutral-400 italic mt-6 pt-4 border-t border-white/10">
+        Editorial note: Prepared using the sources listed and information available on 26 November 2026.
+      </p>
+    `
+  },
   {
     slug: 'vaibhav-sooryavanshi-204-off-53-balls-india-a-uae',
     title: "Vaibhav Sooryavanshi's 204 off 53 Balls: The Teenager Just Rewrote List A Cricket History",

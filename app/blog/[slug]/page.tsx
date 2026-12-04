@@ -174,6 +174,9 @@ export default function ArticlePage({ params }: PageProps) {
           <img
             src={post.heroImage}
             alt={post.heroImageAlt || post.title}
+            width={post.heroImageWidth || 800}
+            height={post.heroImageHeight || 450}
+            decoding="async"
             className="w-full h-auto object-cover"
           />
           {post.heroImageCaption && (

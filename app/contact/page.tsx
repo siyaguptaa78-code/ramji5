@@ -67,6 +67,23 @@ export default function ContactPage() {
 
         {/* Support Channels & Guidelines */}
         <div className="lg:col-span-5 space-y-4">
+          <div className="bg-neutral-900/60 border border-amber-500/30 rounded-xl p-5">
+            <h3 className="text-sm font-bold text-white mb-2 flex items-center gap-2">
+              <Mail className="w-4 h-4 text-amber-400" />
+              <span>Official Email Support</span>
+            </h3>
+            <p className="text-xs text-neutral-400 leading-relaxed mb-3">
+              For account verification, compliance inquiries, or editorial corrections, email our official support desk directly:
+            </p>
+            <a
+              href="mailto:support@ramji247online.com"
+              className="inline-flex items-center gap-2 px-3 py-2 rounded-lg bg-amber-500/10 border border-amber-500/30 text-amber-400 hover:text-white hover:bg-amber-500/20 font-mono text-xs font-bold transition-colors"
+            >
+              <Mail size=14 />
+              <span>support@ramji247online.com</span>
+            </a>
+          </div>
+
           <div className="bg-neutral-900/60 border border-neutral-800 rounded-xl p-5">
             <h3 className="text-sm font-bold text-white mb-2 flex items-center gap-2">
               <ShieldCheck className="w-4 h-4 text-amber-400" />

@@ -1,6 +1,6 @@
 import React from 'react';
 import Link from 'next/link';
-import { ShieldCheck, MessageCircle, AlertTriangle, Lock, Award, HeartHandshake } from 'lucide-react';
+import { ShieldCheck, MessageCircle, AlertTriangle, Lock, Award, HeartHandshake, Mail } from 'lucide-react';
 import { FooterLogo } from './FooterLogo';
 import { WHATSAPP_LINK, WHATSAPP_NUMBER } from '../constants';
 
@@ -97,8 +97,15 @@ export const Footer: React.FC<FooterProps> = ({ siteName, brandNumber, tagline }
               <li><Link href="/promotions" className="hover:text-white transition-colors">VIP Rewards & Bonuses</Link></li>
               <li><Link href="/responsible-gaming" className="hover:text-white transition-colors">Responsible Gaming (18+)</Link></li>
               <li><Link href="/blog" className="hover:text-white transition-colors">Editorial & Sports Blog</Link></li>
-              <li><Link href="/terms" className="hover:text-white transition-colors">Terms of Information</Link></li>
+              <li><Link href="/terms" className="hover:text-white transition-colors">Terms and Conditions</Link></li>
+              <li><Link href="/privacy-policy" className="hover:text-white transition-colors">Privacy Policy</Link></li>
               <li><a href={WHATSAPP_LINK} target="_blank" rel="noopener noreferrer" className="text-emerald-400 font-bold hover:underline">Instant WhatsApp Demo</a></li>
+              <li>
+                <a href="mailto:support@ramji247online.com" className="inline-flex items-center gap-1.5 text-amber-400 font-semibold hover:text-white transition-colors underline underline-offset-2">
+                  <Mail size=12 />
+                  <span>support@ramji247online.com</span>
+                </a>
+              </li>
             </ul>
           </div>
         </div>
