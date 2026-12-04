@@ -102,7 +102,7 @@ export const Footer: React.FC<FooterProps> = ({ siteName, brandNumber, tagline }
               <li><a href={WHATSAPP_LINK} target="_blank" rel="noopener noreferrer" className="text-emerald-400 font-bold hover:underline">Instant WhatsApp Demo</a></li>
               <li>
                 <a href="mailto:support@ramji247online.com" className="inline-flex items-center gap-1.5 text-amber-400 font-semibold hover:text-white transition-colors underline underline-offset-2">
-                  <Mail size=12 />
+                  <Mail size={12} />
                   <span>support@ramji247online.com</span>
                 </a>
               </li>

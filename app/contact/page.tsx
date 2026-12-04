@@ -79,7 +79,7 @@ export default function ContactPage() {
               href="mailto:support@ramji247online.com"
               className="inline-flex items-center gap-2 px-3 py-2 rounded-lg bg-amber-500/10 border border-amber-500/30 text-amber-400 hover:text-white hover:bg-amber-500/20 font-mono text-xs font-bold transition-colors"
             >
-              <Mail size=14 />
+              <Mail size={14} />
               <span>support@ramji247online.com</span>
             </a>
           </div>
