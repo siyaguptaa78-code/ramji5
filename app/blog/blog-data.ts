@@ -22,6 +22,111 @@ export interface BlogPost {
 
 export const RAMJI5_BLOG_POSTS: BlogPost[] = [
   {
+    slug: 'india-sri-lanka-squads-2026-bumrah-returns-samson-dropped',
+    title: "India vs Sri Lanka: Bumrah Returns, Samson Misses Out as New Squads Are Announced",
+    shortTitle: "India vs Sri Lanka 2026 Squads Announced",
+    metaTitle: "India vs Sri Lanka: Bumrah Returns, Samson Misses Out as New Squads Are Announced",
+    metaDescription: "India have named their ODI and T20I squads for Sri Lanka. Bumrah, Jadeja and Washington return to ODIs, while Prabhsimran replaces Samson in T20Is.",
+    category: "Daily Sports Brief",
+    readTime: "2–3 Min Read",
+    publishedDate: "4 December 2026",
+    isoDate: "2026-12-04T00:00:00+05:30",
+    author: "RAMJI247 Sports Editorial Desk",
+    heroImage: '/images/blog/ramji247online-com-04-dec-2026.webp',
+    heroImageAlt: "Illustrative Indian cricket squad arriving at a stadium ahead of an international series",
+    heroImageCaption: "India’s Sri Lanka squads bring back experience and open new doors in the T20I group.",
+    heroImageWidth: 429,
+    heroImageHeight: 724,
+    summary: "India announced separate ODI and T20I squads on 4 December for the Sri Lanka white-ball series: Jasprit Bumrah, Ravindra Jadeja, and Washington Sundar return to ODIs under Shubman Gill, while Shreyas Iyer captains a refreshed T20I squad without Sanju Samson.",
+    tableOfContents: [
+      { id: "story-20s", label: "The story in 20 seconds" },
+      { id: "biggest-calls", label: "The biggest selection calls" },
+      { id: "fresh-look-t20is", label: "A fresh look in T20Is" },
+      { id: "series-schedule", label: "Series schedule" },
+      { id: "what-to-watch", label: "What to watch" },
+      { id: "sources", label: "Sources" }
+    ],
+    faqs: [],
+    contentHtml: `
+      <h2 id="story-20s">The story in 20 seconds</h2>
+      <p>India’s next white-ball assignment is set. The selectors announced separate ODI and T20I squads for the Sri Lanka series on 4 December, with a few major changes that will shape the conversation ahead of the first match.</p>
+      <ul>
+        <li>Shubman Gill will captain the ODI team; KL Rahul is the new vice-captain.</li>
+        <li>Jasprit Bumrah, Ravindra Jadeja and Washington Sundar return to the ODI squad.</li>
+        <li>Shreyas Iyer will lead the T20I side, with Tilak Varma as vice-captain.</li>
+        <li>Sanju Samson and Bhuvneshwar Kumar miss out on T20I selection; Prabhsimran Singh and Shahbaz Ahmed are included.</li>
+      </ul>
+      <h2 id="biggest-calls">The biggest selection calls</h2>
+      <p>The ODI squad brings back experienced options in Bumrah and Jadeja, while Washington Sundar adds another spin-bowling all-round choice. KL Rahul’s promotion to vice-captain is another notable change.</p>
+      <h2 id="fresh-look-t20is">A fresh look in T20Is</h2>
+      <p>Prabhsimran Singh earns a chance after strong domestic performances, while Shahbaz Ahmed returns to the national setup. The omission of Samson and Bhuvneshwar is likely to remain a major talking point.</p>
+      <h2 id="series-schedule">Series schedule</h2>
+      <p>The ODI series begins on 13 December in Visakhapatnam, followed by matches on 16 and 19 December. The T20I leg is scheduled for 22, 24 and 27 December.</p>
+      <h2 id="what-to-watch">What to watch</h2>
+      <p>The series offers India another opportunity to settle combinations ahead of the 2027 ODI World Cup cycle, while the T20I group gets a chance to test new options.</p>
+
+      <h2 id="sources">Sources</h2>
+      <ul>
+        <li>India Today – Squad announcement and selection details: <a href="https://www.indiatoday.in/sports/cricket/story/india-vs-sri-lanka-squad-announcement-live-updates-t20i-odi-bcci-3053676-2026-12-04" target="_blank" rel="noopener noreferrer" class="text-rose-400 hover:underline">indiatoday.in</a></li>
+        <li>Indian Express – India squads and series schedule: <a href="https://indianexpress.com/article/sports/cricket/india-squad-sri-lanka-odi-series-t20i-virat-kohli-rohit-sharma-jasprit-bumrah-hardik-pandya-shreyas-iyer-shubman-gill-gautam-gambhir-10990908/" target="_blank" rel="noopener noreferrer" class="text-rose-400 hover:underline">indianexpress.com</a></li>
+      </ul>
+      <p class="text-xs text-neutral-400 italic mt-6 pt-4 border-t border-white/10">
+        Image note: AI-generated illustrative visual, not a documentary photograph of the named players or match. Prepared on 4 December 2026.
+      </p>
+    `
+  },
+  {
+    slug: 'gurnoor-brar-test-debut-new-zealand-pace-interview-december-2026',
+    title: "Gurnoor Brar’s Big Promise After Test Debut: Pace Will Stay His Strength",
+    shortTitle: "Gurnoor Brar After New Zealand Test Debut",
+    metaTitle: "Gurnoor Brar’s Big Promise After Test Debut: Pace Will Stay His Strength",
+    metaDescription: "India seamer Gurnoor Brar says he will not compromise on pace after his Test debut in New Zealand. Read his key takeaways and what comes next.",
+    category: "Daily Sports Editorial",
+    readTime: "2 Min Read",
+    publishedDate: "3 December 2026",
+    isoDate: "2026-12-03T00:00:00+05:30",
+    author: "RAMJI247 Sports Editorial Desk",
+    heroImage: '/images/blog/ramji247online-com-03-dec-2026.webp',
+    heroImageAlt: "India fast bowler Gurnoor Brar delivering a pace delivery during a Test match",
+    heroImageCaption: "Illustrative cricket photograph: a fast bowler delivering at pace.",
+    heroImageWidth: 545,
+    heroImageHeight: 455,
+    summary: "After taking two wickets on his Test debut at Hagley Oval in Christchurch, 26-year-old India seamer Gurnoor Brar said he will not compromise on pace while working to sharpen his consistency and fitness.",
+    tableOfContents: [
+      { id: "quick-read", label: "Quick read" },
+      { id: "taste-of-test", label: "A debut that gave him a taste of Test cricket" },
+      { id: "no-compromise-pace", label: "No compromise on pace" },
+      { id: "support-standards", label: "Support and standards inside the team" },
+      { id: "sources", label: "Sources" }
+    ],
+    faqs: [],
+    contentHtml: `
+      <h2 id="quick-read">Quick read</h2>
+      <ul>
+        <li>Brar made his Test debut during India’s New Zealand tour.</li>
+        <li>He says he will not reduce his pace.</li>
+        <li>His next focus is better consistency and bowling areas.</li>
+      </ul>
+      <h2 id="taste-of-test">A debut that gave him a taste of Test cricket</h2>
+      <p>India seamer Gurnoor Brar has reflected on his first Test experience after the New Zealand tour. The 26-year-old received a late call-up and made his debut at Hagley Oval in Christchurch.</p>
+      <p>He picked up two wickets and said the tour gave him valuable experience of bowling in different conditions. Early preparation helped him adjust to New Zealand’s pitches, weather and outfields.</p>
+      <h2 id="no-compromise-pace">No compromise on pace</h2>
+      <p>Brar’s clearest message was about his biggest strength: speed. He said he does not want to reduce his pace and plans to improve his fitness so he can maintain it across long spells.</p>
+      <p>His next step is to become more consistent with his lengths, read batters better and build stronger plans. Pace creates excitement, but control and repeatability decide how often a fast bowler influences a match.</p>
+      <h2 id="support-standards">Support and standards inside the team</h2>
+      <p>Brar spoke positively about training with senior Indian batters and receiving support from captain Shubman Gill. Facing high-quality players in practice helped him understand how small the margin for error can be.</p>
+      <p>India’s key question is how the young seamer develops from a promising debut into a reliable option.</p>
+
+      <h2 id="sources">Sources</h2>
+      <ul>
+        <li>Times of India – Gurnoor Brar interview, 3 December 2026: <a href="https://timesofindia.indiatimes.com/sports/cricket/india-vs-new-zealand/exclusive-i-am-not-going-to-compromise-on-pace-want-to-get-more-consistent-gurnoor-brar/articleshow/136368194.cms" target="_blank" rel="noopener noreferrer" class="text-rose-400 hover:underline">timesofindia.indiatimes.com</a></li>
+      </ul>
+      <p class="text-xs text-neutral-400 italic mt-6 pt-4 border-t border-white/10">
+        Editorial note: Independent factual sports journalism prepared on 3 December 2026.
+      </p>
+    `
+  },
+  {
     slug: 'shubman-gill-india-new-zealand-test-series-draw-december-2026',
     title: "Shubman Gill Sees Room to Improve After India's 0-0 Test Series Draw in New Zealand",
     shortTitle: "Shubman Gill on India's 0-0 NZ Test Draw",
