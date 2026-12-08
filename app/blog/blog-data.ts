@@ -22,6 +22,251 @@ export interface BlogPost {
 
 export const RAMJI5_BLOG_POSTS: BlogPost[] = [
   {
+    slug: 'sheetal-devi-dubai-para-archery-qualification-689-2026',
+    title: "Sheetal Devi Tops Dubai Para Archery Qualification",
+    shortTitle: "Sheetal Devi Tops Dubai Para Archery Qualification",
+    metaTitle: "Sheetal Devi Leads Dubai Para Archery Qualification with 689",
+    metaDescription: "India’s Sheetal Devi topped the women’s compound qualification at the Dubai 2026 World Archery Para Series with 689 points after 72 arrows.",
+    category: "Para Sports",
+    readTime: '3 Min Read',
+    publishedDate: "7 December 2026",
+    isoDate: "2026-12-07T00:00:00+05:30",
+    author: "RAMJI247 Sports Editorial Desk",
+    heroImage: '/images/blog/ramji247online-com-07-dec-2026.webp',
+    heroImageAlt: "Indian para archer aiming a compound bow during an outdoor competition; illustrative image.",
+    heroImageCaption: "Illustrative AI-generated sports image; not an official event photograph.",
+    heroImageWidth: 435,
+    heroImageHeight: 724,
+    summary: "with 689 India’s world number one compound archer leads the field after 72 arrows at the season-ending World Archery Para Series in Dubai.",
+    tableOfContents: [
+      { id: "the-story", label: "The Story" },
+      { id: "the-qualification-numbers", label: "The Qualification Numbers" },
+      { id: "a-strong-start-from-india", label: "A Strong Start from India" },
+      { id: "what-happens-next", label: "What Happens Next?" },
+      { id: "why-this-event-matters", label: "Why This Event Matters" },
+      { id: "the-takeaway", label: "The Takeaway" },
+      { id: "the-quick-take", label: "The Quick Take" },
+      { id: "sources", label: "Sources" }
+    ],
+    faqs: [],
+    contentHtml: `
+      <h2 id="the-story">The Story</h2>
+      <p>Sheetal Devi has made a strong start at the season-ending Hyundai World Archery Para Series in Dubai. The Indian para archer topped the women’s compound qualification round with 689 points after 72 arrows on 6 December, setting herself up well for the elimination rounds.</p>
+      <h2 id="the-qualification-numbers">The Qualification Numbers</h2>
+      <ul>
+        <li>Sheetal Devi: 689 points, first place.</li>
+        <li>Julie Rigault Chupin of France: 674, second place.</li>
+        <li>India’s Jyoti: 673, third place.</li>
+        <li>The qualification round consisted of 72 arrows.</li>
+      </ul>
+      <h2 id="a-strong-start-from-india">A Strong Start from India</h2>
+      <p>Sheetal’s score put her 15 points clear of the second-placed archer. Jyoti also finished inside the top three, giving India two high-ranked competitors heading into the matchplay stage.</p>
+      <h2 id="what-happens-next">What Happens Next?</h2>
+      <p>The Dubai event runs from 6 to 10 December. Individual elimination matches are scheduled for 7 and 8 December, followed by team finals and individual finals later in the week.</p>
+      <h2 id="why-this-event-matters">Why This Event Matters</h2>
+      <p>The Dubai competition is the season finale of the inaugural Hyundai World Archery Para Series. It brings together athletes from 13 nations and offers another international test for leading para archers.</p>
+      <h2 id="the-takeaway">The Takeaway</h2>
+      <p>Qualification is only the opening step, not the final medal result. Sheetal’s top ranking gives her a strong platform, but the elimination matches will decide who advances to the medal rounds.</p>
+      <h2 id="the-quick-take">The Quick Take</h2>
+      <ul>
+        <li>Qualification rank: 1st</li>
+        <li>Sheetal Devi: 689 points</li>
+        <li>Second place: 674</li>
+        <li>Next stage: Individual eliminations on 7–8 December</li>
+      </ul>
+
+      <h2 id="sources">Sources</h2>
+      <ul>
+        <li>World Archery – Official Dubai 2026 event preview and schedule: <a href="https://www.worldarchery.sport/news/202738/preview-archers-gather-dubai-season-ending-world-series" target="_blank" rel="noopener noreferrer" class="text-rose-400 hover:underline">worldarchery.sport</a></li>
+        <li>World Archery IANSEO – Official qualification results The 689-point score and ranking are from the official qualification results after 72 arrows. Qualification position should not be described as a final medal.: <a href="https://info.ianseo.net/26FAZZA/Qualification/?Event%5B%5D=PCM&amp;Event%5B%5D=PCW&amp;Event%5B%5D=PRM&amp;Event%5B%5D=PRW&amp;Event%5B%5D=VI1&amp;Event%5B%5D=W1M&amp;type=0" target="_blank" rel="noopener noreferrer" class="text-rose-400 hover:underline">info.ianseo.net</a></li>
+      </ul>
+      <p class="text-xs text-neutral-400 italic mt-6 pt-4 border-t border-white/10">
+        Editorial note: This article is a concise sports-news explainer. Update it only when a verified official result or new development is available.
+      </p>
+    `
+  },
+  {
+    slug: 'baroda-win-syed-mushtaq-ali-trophy-2026-final',
+    title: "Baroda End 12-Year Wait with Third Syed Mushtaq Ali Trophy Title",
+    shortTitle: "Baroda End 12-Year Wait with Third Syed Mushtaq Ali",
+    metaTitle: "Baroda Win Syed Mushtaq Ali Trophy 2026: Rasikh Salam Stars in Final",
+    metaDescription: "Baroda beat Andhra by seven wickets to win the 2026 Syed Mushtaq Ali Trophy. Rasikh Salam scored 67 not out and Safvan Patel took 3/22.",
+    category: "Domestic Cricket",
+    readTime: '3 Min Read',
+    publishedDate: "6 December 2026",
+    isoDate: "2026-12-06T14:00:00+05:30",
+    author: "RAMJI247 Sports Editorial Desk",
+    heroImage: '/images/blog/ramji247online-com-06-dec-2026-b.webp',
+    heroImageAlt: "Cricket players celebrating a domestic T20 trophy victory; illustrative sports image.",
+    heroImageCaption: "Illustrative AI-generated sports image; not an official event photograph.",
+    heroImageWidth: 434,
+    heroImageHeight: 724,
+    summary: "Rasikh Salam Dar’s unbeaten 67 powered a seven-wicket final win over Andhra in Nagpur. Here are the moments that decided the 2026 final.",
+    tableOfContents: [
+      { id: "the-story", label: "The Story" },
+      { id: "the-final-in-four-numbers", label: "The Final, in Four Numbers" },
+      { id: "how-baroda-turned-the-match", label: "How Baroda Turned the Match" },
+      { id: "rasikhs-night-to-remember", label: "Rasikh’s Night to Remember" },
+      { id: "why-this-title-matters", label: "Why This Title Matters" },
+      { id: "the-takeaway", label: "The Takeaway" },
+      { id: "the-quick-take", label: "The Quick Take" },
+      { id: "sources", label: "Sources" }
+    ],
+    faqs: [],
+    contentHtml: `
+      <h2 id="the-story">The Story</h2>
+      <p>Baroda have their hands back on the Syed Mushtaq Ali Trophy. In the December 6 final at the Vidarbha Cricket Association Stadium in Nagpur, they chased down Andhra’s 150 with seven wickets and 18 balls to spare. It was a composed finish to a tournament that gave Baroda their third title—and their first since 2013–14.</p>
+      <h2 id="the-final-in-four-numbers">The Final, in Four Numbers</h2>
+      <ul>
+        <li>Andhra: 150 all out in 20 overs.</li>
+        <li>Baroda: 154/3 in 17 overs.</li>
+        <li>Rasikh Salam Dar: unbeaten 67 from 36 balls, after taking two wickets.</li>
+        <li>Safvan Patel: 3 wickets for 22 runs, the key bowling return for Baroda.</li>
+      </ul>
+      <h2 id="how-baroda-turned-the-match">How Baroda Turned the Match</h2>
+      <p>Andhra had moments of promise, with Ricky Bhui making 42 from 22 balls. But Baroda’s bowlers kept the total within reach. Safvan Patel’s three-wicket spell put pressure on the middle order, while Rasikh contributed with the ball before taking charge of the chase.</p>
+      <h2 id="rasikhs-night-to-remember">Rasikh’s Night to Remember</h2>
+      <p>Rasikh’s 67 not out was the defining innings. He kept the chase moving without allowing the required rate to become a problem. Shivalik Sharma’s 29 and Shashwat Rawat’s 22 helped provide support, while captain Krunal Pandya remained unbeaten at the finish.</p>
+      <h2 id="why-this-title-matters">Why This Title Matters</h2>
+      <p>The win gave Baroda their third SMAT crown, drawing them level with Tamil Nadu for the most titles. It also ended a 12-year gap since their previous triumph in the competition. Andhra, meanwhile, were left waiting for a maiden title after reaching their first final.</p>
+      <h2 id="the-takeaway">The Takeaway</h2>
+      <p>This was not just a big-hitting finish. Baroda built the win through disciplined bowling, a manageable target and one outstanding all-round performance.</p>
+      <h2 id="the-quick-take">The Quick Take</h2>
+      <ul>
+        <li>Champions: Baroda</li>
+        <li>Final: beat Andhra by 7 wickets</li>
+        <li>Target chased: 151</li>
+        <li>Rasikh Salam: 67* off 36 balls</li>
+      </ul>
+
+      <h2 id="sources">Sources</h2>
+      <ul>
+        <li>Indian Express – Rasikh Dar’s all-round show fires Baroda to third SMAT title: <a href="https://indianexpress.com/article/sports/cricket/baroda-defeat-andhra-win-third-smat-title-2026-final-rasikh-dar-10994192/" target="_blank" rel="noopener noreferrer" class="text-rose-400 hover:underline">indianexpress.com</a></li>
+        <li>Mint – Baroda beat Andhra by seven wickets in SMAT final Match score and player figures are based on reports published on 6 December 2026. This is a match report, not a prediction or betting guide.: <a href="https://www.livemint.com/sports/cricket-news/syed-mushtaq-ali-trophy-final-rasikh-salam-dars-unbeaten-67-safvan-patels-3-22-help-baroda-beat-andhra-by-7-wickets-11796567042471.html" target="_blank" rel="noopener noreferrer" class="text-rose-400 hover:underline">livemint.com</a></li>
+      </ul>
+      <p class="text-xs text-neutral-400 italic mt-6 pt-4 border-t border-white/10">
+        Editorial note: Written for sports news and general information. Verify live or changing scores against the linked official source before updating the article.
+      </p>
+    `
+  },
+  {
+    slug: 'andhra-first-syed-mushtaq-ali-trophy-final-2026',
+    title: "Andhra Make History: First-Ever Syed Mushtaq Ali Trophy Final Puts a New Team in the Spotlight",
+    shortTitle: "Andhra Make History: First-Ever Syed Mushtaq Ali Trophy",
+    metaTitle: "Andhra Reach First-Ever Syed Mushtaq Ali Trophy Final | Ramji247 Online",
+    metaDescription: "Andhra have reached their first-ever Syed Mushtaq Ali Trophy final after a five-wicket semi-final win over Punjab. Here is why the historic run matters.",
+    category: "Quick Read",
+    readTime: '3 Min Read',
+    publishedDate: "6 December 2026",
+    isoDate: "2026-12-06T09:00:00+05:30",
+    author: "RAMJI247 Sports Editorial Desk",
+    heroImage: '/images/blog/ramji247online-com-06-dec-2026-a.webp',
+    heroImageAlt: "Andhra Make History: First-Ever Syed Mushtaq Ali Trophy Final Puts a New Team in the Spotlight — illustrative cricket editorial image.",
+    heroImageCaption: "Illustrative AI-generated editorial image; not a documentary photograph of the match or players.",
+    heroImageWidth: 470,
+    heroImageHeight: 165,
+    summary: "A breakthrough domestic T20 campaign has brought Andhra to the title match in Nagpur. Here is why the moment matters beyond one final.",
+    tableOfContents: [
+      { id: "the-story", label: "The Story" },
+      { id: "the-story-in-20-seconds", label: "The Story in 20 Seconds" },
+      { id: "why-this-run-matters", label: "Why This Run Matters" },
+      { id: "what-to-watch", label: "What to Watch" },
+      { id: "the-bigger-picture", label: "The Bigger Picture" },
+      { id: "the-quick-take", label: "The Quick Take" },
+      { id: "sources", label: "Sources" }
+    ],
+    faqs: [],
+    contentHtml: `
+      <h2 id="the-story">The Story</h2>
+      <p>For Andhra cricket, this is more than another Sunday fixture. The team has reached its first-ever Syed Mushtaq Ali Trophy final, giving a state side with a growing talent pool a chance to finish a landmark campaign with silverware.</p>
+      <h2 id="the-story-in-20-seconds">The Story in 20 Seconds</h2>
+      <ul>
+        <li>Andhra qualified for its maiden Syed Mushtaq Ali Trophy final after beating Punjab by five wickets in the semifinal.</li>
+        <li>Baroda are the opponents in the final at the Vidarbha Cricket Association Stadium in Nagpur on 6 December.</li>
+        <li>The run to the final has put Andhra’s domestic depth and T20 planning in focus.</li>
+      </ul>
+      <h2 id="why-this-run-matters">Why This Run Matters</h2>
+      <p>A first final can change how a team sees itself. It gives younger players a high-pressure stage, rewards a season of consistent performances and gives the state’s cricket system a visible benchmark to build on.</p>
+      <h2 id="what-to-watch">What to Watch</h2>
+      <p>The key test is whether Andhra can keep its batting intent while managing the pressure of a final. In T20 cricket, one partnership, one tight spell or one sharp fielding moment can swing the game.</p>
+      <h2 id="the-bigger-picture">The Bigger Picture</h2>
+      <p>Domestic tournaments are where India’s next group of dependable T20 players is tested. A strong campaign from a team outside the usual headline names is a reminder that talent can emerge from every corner of the domestic circuit.</p>
+      <h2 id="the-quick-take">The Quick Take</h2>
+      <ul>
+        <li>Andhra are playing their first Syed Mushtaq Ali Trophy final.</li>
+        <li>The final is against Baroda in Nagpur on 6 December 2026.</li>
+        <li>The result matters, but the season-long progress is the bigger story.</li>
+      </ul>
+
+      <h2 id="sources">Sources</h2>
+      <ul>
+        <li>The Indian Express – Andhra’s first-ever SMAT final and team build-up: <a href="https://indianexpress.com/section/cricket/" target="_blank" rel="noopener noreferrer" class="text-rose-400 hover:underline">indianexpress.com</a></li>
+        <li>BCCI – Baroda vs Andhra, SMAT Elite Final, 6 December 2026 Match status can change during the day. Check the official BCCI match centre for the final score before publishing any live-score update.: <a href="https://www.bcci.tv/matches/240622/More/match-details" target="_blank" rel="noopener noreferrer" class="text-rose-400 hover:underline">bcci.tv</a></li>
+      </ul>
+      <p class="text-xs text-neutral-400 italic mt-6 pt-4 border-t border-white/10">
+        Editorial standard: This article is written as a concise sports-news explainer.
+      </p>
+    `
+  },
+  {
+    slug: 'india-sri-lanka-squads-bumrah-returns-samson-out-2026',
+    title: "Bumrah Returns, Samson Misses Out: India’s Sri Lanka Squads Bring a Big T20 Talking Point",
+    shortTitle: "Bumrah Returns, Samson Misses Out: India’s Sri Lanka",
+    metaTitle: "Bumrah Returns, Samson Misses Out: India’s Sri Lanka Squads Bring a Big T20 Talking Point",
+    metaDescription: "India have named separate ODI and T20I squads for Sri Lanka. Bumrah returns to the ODI side, while Sanju Samson is left out of the T20I group.",
+    category: "India Cricket — Squad Update",
+    readTime: '3 Min Read',
+    publishedDate: "5 December 2026",
+    isoDate: "2026-12-05T00:00:00+05:30",
+    author: "RAMJI247 Sports Editorial Desk",
+    heroImage: '/images/blog/ramji247online-com-05-dec-2026.webp',
+    heroImageAlt: "BCCI official India squad announcement graphic for the Sri Lanka tour.",
+    heroImageCaption: "BCCI official squad announcement image. Use subject to BCCI website image terms / permission.",
+    heroImageWidth: 1920,
+    heroImageHeight: 1080,
+    summary: "India have named separate ODI and T20I squads for Sri Lanka. Bumrah returns to the ODI side, while Sanju Samson is left out of the T20I group.",
+    tableOfContents: [
+      { id: "the-story", label: "The story" },
+      { id: "the-main-points", label: "The main points" },
+      { id: "the-selection-call-that-caught-attention", label: "The selection call that caught attention" },
+      { id: "a-look-at-the-six-match-schedule", label: "A look at the six-match schedule" },
+      { id: "what-to-watch-next", label: "What to watch next" },
+      { id: "the-takeaway", label: "The takeaway" },
+      { id: "sources", label: "Sources" }
+    ],
+    faqs: [],
+    contentHtml: `
+      <h2 id="the-story">The story</h2>
+      <p>The selection announcement was supposed to be about India’s next white-ball assignment. But one name quickly became the biggest talking point: Sanju Samson.</p>
+      <p>The BCCI announced three ODIs and three T20Is against Sri Lanka on 4 December. Jasprit Bumrah returns to the ODI group, while Samson is not included in the T20I squad.</p>
+      <h2 id="the-main-points">The main points</h2>
+      <ul>
+        <li>Three ODIs begin on 13 December in Visakhapatnam.</li>
+        <li>The T20I series starts on 22 December in Rajkot.</li>
+        <li>Shubman Gill leads the ODI squad; KL Rahul is vice-captain.</li>
+        <li>Shreyas Iyer captains the T20I side, with Tilak Varma as vice-captain.</li>
+        <li>Bumrah is back in the ODI squad; Samson is omitted from the T20I group.</li>
+      </ul>
+      <h2 id="the-selection-call-that-caught-attention">The selection call that caught attention</h2>
+      <p>Samson’s omission is likely to dominate debate because he had recently been part of India’s T20 setup. Selection, however, is a snapshot of the selectors’ current combination and plans; it should not be treated as a final judgement on a player’s career.</p>
+      <h2 id="a-look-at-the-six-match-schedule">A look at the six-match schedule</h2>
+      <p>India and Sri Lanka will play ODIs in Visakhapatnam, Bengaluru and Ahmedabad on 13, 16 and 19 December. The three T20Is follow in Rajkot, Cuttack and Pune on 22, 24 and 27 December.</p>
+      <h2 id="what-to-watch-next">What to watch next</h2>
+      <p>The return of Bumrah gives India another senior pace option in the ODI group. The T20I side also includes young names such as Vaibhav Sooryavanshi and established players including Abhishek Sharma and Tilak Varma.</p>
+      <h2 id="the-takeaway">The takeaway</h2>
+      <p>The headline is not just who made the squad. It is how India are shaping two different combinations with the 2027 World Cup cycle in view. The first selection debate will now move from the announcement to performances on the field.</p>
+
+      <h2 id="sources">Sources</h2>
+      <ul>
+        <li>BCCI – India’s squads for Muthoot FinCorp white-ball series against Sri Lanka announced, 4 December 2026: <a href="https://www.bcci.tv/news/article/indias-squads-for-muthoot-fincorp-white-ball-series-against-sl-announced" target="_blank" rel="noopener noreferrer" class="text-rose-400 hover:underline">bcci.tv</a></li>
+        <li>ICC – India announce white-ball squads for Sri Lanka series, 4 December 2026: <a href="https://www.icc-cricket.com/news/india-announce-white-ball-squads-for-sri-lanka-series" target="_blank" rel="noopener noreferrer" class="text-rose-400 hover:underline">icc-cricket.com</a></li>
+      </ul>
+      <p class="text-xs text-neutral-400 italic mt-6 pt-4 border-t border-white/10">
+        The omission is reported as a selection fact; do not speculate about private reasons beyond sourced reporting.
+      </p>
+    `
+  },
+  {
     slug: 'india-sri-lanka-squads-2026-bumrah-returns-samson-dropped',
     title: "India vs Sri Lanka: Bumrah Returns, Samson Misses Out as New Squads Are Announced",
     shortTitle: "India vs Sri Lanka 2026 Squads Announced",
