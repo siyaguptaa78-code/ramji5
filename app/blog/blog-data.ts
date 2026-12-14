@@ -22,6 +22,67 @@ export interface BlogPost {
 
 export const RAMJI5_BLOG_POSTS: BlogPost[] = [
   {
+    slug: 'ramji-247-cricket-update-india-u19-women-pakistan-asia-cup',
+    title: "RAMJI 247 Cricket Update: India U19 Women Set Up a Big Asia Cup Test Against Pakistan",
+    shortTitle: "RAMJI 247 Cricket Update: India U19 Women Set Up a Big",
+    metaTitle: "RAMJI 247 Cricket Update: India U19 Women vs Pakistan in Asia Cup",
+    metaDescription: "RAMJI 247 cricket update on India U19 Women’s strong Asia Cup start, Pakistan’s opening win and the key Group A clash in Dubai on December 13.",
+    category: "Youth Cricket",
+    readTime: '3 Min Read',
+    publishedDate: "13 December 2026",
+    isoDate: "2026-12-13T00:00:00+05:30",
+    author: "RAMJI247 Sports Editorial Desk",
+    heroImage: '/images/blog/ramji247online-com-13-dec-2026.webp',
+    heroImageAlt: "Indian women cricketers in blue celebrating together on a cricket field; illustrative image.",
+    heroImageCaption: "Illustrative AI-generated cricket image; not a photograph of the specific match.",
+    heroImageWidth: 434,
+    heroImageHeight: 724,
+    summary: "India opened with a nine-wicket win over Indonesia. The next Group A fixture against Pakistan brings a sharper test at the DP World Women’s U19 Asia Cup in Dubai.",
+    tableOfContents: [
+      { id: "the-story", label: "The Story" },
+      { id: "indias-opening-match-a-complete-team-performance", label: "India’s Opening Match: A Complete Team Performance" },
+      { id: "pakistan-also-arrived-with-momentum", label: "Pakistan Also Arrived with Momentum" },
+      { id: "why-the-india-pakistan-match-matters", label: "Why the India-pakistan Match Matters" },
+      { id: "what-is-next-for-india", label: "What Is Next for India?" },
+      { id: "ramji-247-editorial-note", label: "Ramji 247 Editorial Note" },
+      { id: "the-quick-take", label: "The Quick Take" },
+      { id: "sources", label: "Sources" }
+    ],
+    faqs: [],
+    contentHtml: `
+      <h2 id="the-story">The Story</h2>
+      <p>The DP World Women’s U19 Asia Cup has started with a strong statement from India. In their opening match on December 11, India Under-19 Women restricted Indonesia to 54 and chased the target in just 5.3 overs, winning by nine wickets. The performance set up a high-interest Group A meeting with Pakistan on December 13.</p>
+      <h2 id="indias-opening-match-a-complete-team-performance">India’s Opening Match: A Complete Team Performance</h2>
+      <p>India’s bowlers kept Indonesia to 54 in 19.4 overs. India then reached 59/1 in 5.3 overs. The nine-wicket margin gave the team an early boost and showed the value of disciplined bowling followed by a positive chase.</p>
+      <h2 id="pakistan-also-arrived-with-momentum">Pakistan Also Arrived with Momentum</h2>
+      <p>Pakistan began the tournament with an 86-run win over Thailand. They scored 139/7, then restricted Thailand to 53/8. Aqsa Habib’s unbeaten 47 and Rozina Akram’s three-wicket haul were key contributions in that opening result.</p>
+      <h2 id="why-the-india-pakistan-match-matters">Why the India-pakistan Match Matters</h2>
+      <p>Both sides entered the fixture with a win, making the Group A contest an important early test. For young players, matches like this offer a chance to handle pressure, build confidence and show how they adapt against a strong regional rival.</p>
+      <h2 id="what-is-next-for-india">What Is Next for India?</h2>
+      <p>The tournament runs from December 11 to 20 in Dubai. India’s next listed group match after Pakistan is against Thailand on December 15, with the semi-finals scheduled for December 18 and the final on December 20.</p>
+      <h2 id="ramji-247-editorial-note">Ramji 247 Editorial Note</h2>
+      <p>For readers following a RAMJI 247 cricket update, the key takeaway is the strong opening by India’s young team and the competitive start from Pakistan. Keep the match date and source attached when sharing score updates.</p>
+      <h2 id="the-quick-take">The Quick Take</h2>
+      <ul>
+        <li>India U19 Women beat Indonesia by 9 wickets</li>
+        <li>India: 59/1 in 5.3 overs; Indonesia: 54 in 19.4 overs</li>
+        <li>Pakistan beat Thailand by 86 runs in their opener</li>
+        <li>India vs Pakistan: 13 December, Dubai</li>
+        <li>Final scheduled: 20 December</li>
+      </ul>
+
+      <h2 id="sources">Sources</h2>
+      <ul>
+        <li>BCCI – DP World Women’s U19 Asia Cup 2026 fixtures and results: <a href="https://www.bcci.tv/series/international/47b48a1a-7ea0-48ba-9f11-b1d29afee1a0/dp-world-women-s-u19-asia-cup-9617" target="_blank" rel="noopener noreferrer" class="text-rose-400 hover:underline">bcci.tv</a></li>
+        <li>PCB – Pakistan U19 women beat Thailand by 86 runs, 11 December 2026: <a href="https://www.pcb.com.pk/news-detail/aqsa-s-breezy-47-rozina-s-3-12-give-pakistan-emphatic-win-over-thailand-in-women-s-u19-asia-cup-open.html" target="_blank" rel="noopener noreferrer" class="text-rose-400 hover:underline">pcb.com.pk</a></li>
+        <li>Cricbuzz – ACC Women’s U19 Asia Cup 2026 matches The India-Pakistan fixture is presented as a scheduled match for 13 December, not as a completed result. The phrase RAMJI 247 is used as a brand keyword in the SEO fields and editorial reference, not as an official tournament affiliation.: <a href="https://www.cricbuzz.com/cricket-series/13658/acc-womens-u19-asia-cup-2026/matches" target="_blank" rel="noopener noreferrer" class="text-rose-400 hover:underline">cricbuzz.com</a></li>
+      </ul>
+      <p class="text-xs text-neutral-400 italic mt-6 pt-4 border-t border-white/10">
+        Editorial note: Concise factual explainer prepared on 13 December 2026. Featured image is illustrative.
+      </p>
+    `
+  },
+  {
     slug: 'sheetal-devi-dubai-para-archery-qualification-689-2026',
     title: "Sheetal Devi Tops Dubai Para Archery Qualification",
     shortTitle: "Sheetal Devi Tops Dubai Para Archery Qualification",
