@@ -22,6 +22,66 @@ export interface BlogPost {
 
 export const RAMJI5_BLOG_POSTS: BlogPost[] = [
   {
+    slug: 'bwf-world-tour-finals-2026-wang-zhiyi-antonsen-lakshya-sen',
+    title: "World Tour Finals 2026: Wang Zhiyi and Anders Antonsen Finish on Top as Lakshya Sen Falls Short",
+    shortTitle: "World Tour Finals 2026: Wang Zhiyi and Anders Antonsen",
+    metaTitle: "BWF World Tour Finals 2026: Champions, Lakshya Sen and PV Sindhu Update",
+    metaDescription: "Wang Zhiyi and Anders Antonsen won the 2026 BWF World Tour Finals in Hangzhou. See the singles champions and how Lakshya Sen and PV Sindhu fared.",
+    category: "Badminton",
+    readTime: '3 Min Read',
+    publishedDate: "14 December 2026",
+    isoDate: "2026-12-14T00:00:00+05:30",
+    author: "RAMJI247 Sports Editorial Desk",
+    heroImage: '/images/blog/ramji247online-com-14-dec-2026.webp',
+    heroImageAlt: "Female badminton player lunging forward for a shuttlecock during an indoor tournament; illustrative sports image.",
+    heroImageCaption: "Illustrative AI-generated sports image; not a documentary match photograph.",
+    heroImageWidth: 434,
+    heroImageHeight: 724,
+    summary: "The season-ending badminton event wrapped up in Hangzhou, with Chinese and Danish singles champions and a mixed result for India.",
+    tableOfContents: [
+      { id: "the-story", label: "The Story" },
+      { id: "the-singles-champions", label: "The Singles Champions" },
+      { id: "how-india-fared", label: "How India Fared" },
+      { id: "why-the-finals-matter", label: "Why the Finals Matter" },
+      { id: "the-takeaway", label: "The Takeaway" },
+      { id: "the-quick-take", label: "The Quick Take" },
+      { id: "sources", label: "Sources" }
+    ],
+    faqs: [],
+    contentHtml: `
+      <h2 id="the-story">The Story</h2>
+      <p>The BWF World Tour Finals concluded in Hangzhou on December 13, bringing together the season’s leading players. Wang Zhiyi won the women’s singles title, while Denmark’s Anders Antonsen claimed the men’s singles crown. For India, Lakshya Sen reached the semifinals, while P.V. Sindhu exited during the group stage.</p>
+      <h2 id="the-singles-champions">The Singles Champions</h2>
+      <ul>
+        <li>Wang Zhiyi defeated compatriot Chen Yufei in the women’s singles final.</li>
+        <li>Anders Antonsen won the men’s singles title.</li>
+        <li>The tournament ran from December 9 to 13 in Hangzhou, China.</li>
+      </ul>
+      <h2 id="how-india-fared">How India Fared</h2>
+      <p>Lakshya Sen’s run ended in the semifinals, while P.V. Sindhu did not progress beyond the group stage. The results underline the depth of the field at the season-ending event and the fine margins involved at the highest level.</p>
+      <h2 id="why-the-finals-matter">Why the Finals Matter</h2>
+      <p>The World Tour Finals bring together top performers from the season. A title here is a major end-of-year achievement, while a semifinal appearance can still offer valuable experience against elite opposition.</p>
+      <h2 id="the-takeaway">The Takeaway</h2>
+      <p>The tournament closed with different stories across the draws: dominant finishing from the champions, tough tests for the Indian contingent and another reminder of how competitive the international badminton circuit has become.</p>
+      <h2 id="the-quick-take">The Quick Take</h2>
+      <ul>
+        <li>Women’s singles: Wang Zhiyi champion</li>
+        <li>Men’s singles: Anders Antonsen champion</li>
+        <li>Lakshya Sen: semifinal finish</li>
+        <li>P.V. Sindhu: group-stage exit</li>
+      </ul>
+
+      <h2 id="sources">Sources</h2>
+      <ul>
+        <li>Apex Sports News – BWF World Tour Finals 2026 winners and Indian results, 14 December 2026: <a href="https://apexsportsnews.in/latest" target="_blank" rel="noopener noreferrer" class="text-rose-400 hover:underline">apexsportsnews.in</a></li>
+        <li>BWF World Tour Finals 2026 – tournament results Tournament results are summarized from available event reporting and results listings. The article does not imply that the illustrative image depicts a named athlete.: <a href="https://www.racketplus.com/en/badminton-data/tournament/bwf-world-tour-finals-2026-6d83e09190/" target="_blank" rel="noopener noreferrer" class="text-rose-400 hover:underline">racketplus.com</a></li>
+      </ul>
+      <p class="text-xs text-neutral-400 italic mt-6 pt-4 border-t border-white/10">
+        Editorial note: Concise factual explainer prepared on 14 December 2026. Featured image is illustrative.
+      </p>
+    `
+  },
+  {
     slug: 'ramji-247-cricket-update-india-u19-women-pakistan-asia-cup',
     title: "RAMJI 247 Cricket Update: India U19 Women Set Up a Big Asia Cup Test Against Pakistan",
     shortTitle: "RAMJI 247 Cricket Update: India U19 Women Set Up a Big",
