@@ -22,6 +22,118 @@ export interface BlogPost {
 
 export const RAMJI5_BLOG_POSTS: BlogPost[] = [
   {
+    slug: 'east-bengal-mumbai-city-2-0-isl-december-2026',
+    title: "East Bengal’s Five-Minute Burst Leaves Mumbai City Searching for Answers",
+    shortTitle: "East Bengal’s Five-Minute Burst Leaves Mumbai City",
+    metaTitle: "East Bengal Beat Mumbai City 2–0 as Islanders Suffer Fifth Straight Loss",
+    metaDescription: "East Bengal defeated Mumbai City 2-0 in the ISL on December 13, with Dani Ramírez and Łukasz Zwoliński scoring within five minutes.",
+    category: "Indian Super League",
+    readTime: '3 Min Read',
+    publishedDate: "15 December 2026",
+    isoDate: "2026-12-15T14:00:00+05:30",
+    author: "RAMJI247 Sports Editorial Desk",
+    heroImage: '/images/blog/ramji247online-com-15-dec-2026-b.webp',
+    heroImageAlt: "Two football players competing for possession during an Indian league match; illustrative AI-generated sports image.",
+    heroImageCaption: "Illustrative AI-generated sports photograph; not an official event image.",
+    heroImageWidth: 434,
+    heroImageHeight: 362,
+    summary: "Dani Ramírez and Łukasz Zwoliński struck in quick succession as East Bengal secured a 2–0 away win in Mumbai.",
+    tableOfContents: [
+      { id: "the-story", label: "The Story" },
+      { id: "two-goals-five-minutes", label: "Two Goals, Five Minutes" },
+      { id: "mumbai-had-possession-but-no-goal", label: "Mumbai Had Possession But No Goal" },
+      { id: "the-table-impact", label: "The Table Impact" },
+      { id: "what-happens-next", label: "What Happens Next?" },
+      { id: "the-quick-take", label: "The Quick Take" },
+      { id: "sources", label: "Sources" }
+    ],
+    faqs: [],
+    contentHtml: `
+      <h2 id="the-story">The Story</h2>
+      <p>East Bengal produced a decisive first-half spell to beat Mumbai City FC 2–0 in the Indian Super League on 13 December. Two goals inside five minutes gave the visitors control at Mumbai Football Arena and extended Mumbai City’s difficult run in the league.</p>
+      <h2 id="two-goals-five-minutes">Two Goals, Five Minutes</h2>
+      <p>Dani Ramírez opened the scoring in the 19th minute after a pass from Łukasz Zwoliński. Five minutes later, the roles were reversed: Ramírez supplied the pass and Zwoliński finished to make it 2–0.</p>
+      <h2 id="mumbai-had-possession-but-no-goal">Mumbai Had Possession But No Goal</h2>
+      <p>Mumbai City enjoyed more of the ball and created attempts, but East Bengal defended the lead. The home side could not turn its pressure into a goal.</p>
+      <h2 id="the-table-impact">The Table Impact</h2>
+      <p>The win moved East Bengal to eighth place, while Mumbai City remained 12th with two points from eight matches, according to the league’s match report. The result also extended Mumbai’s losing run to five league matches.</p>
+      <h2 id="what-happens-next">What Happens Next?</h2>
+      <p>Mumbai need a response in their next fixture, while East Bengal will look to build on a first league win after a four-match winless spell. Both sides have clear areas to address as the season continues.</p>
+      <h2 id="the-quick-take">The Quick Take</h2>
+      <ul>
+        <li>Final score: Mumbai City 0–2 East Bengal</li>
+        <li>Dani Ramírez: 19’</li>
+        <li>Łukasz Zwoliński: 24’</li>
+        <li>Mumbai City: fifth straight league defeat</li>
+      </ul>
+
+      <h2 id="sources">Sources</h2>
+      <ul>
+        <li>Indian Super League – Official match centre, Mumbai City FC vs East Bengal FC: <a href="https://www.indiansuperleague.com/matchcentre/194684" target="_blank" rel="noopener noreferrer" class="text-rose-400 hover:underline">indiansuperleague.com</a></li>
+        <li>East Bengal and Mumbai City match report – official league release The match was played on 13 December and reported in the 15 December sports-news cycle. Match result and goal times are from the official ISL match centre.: <a href="https://www.indiansuperleague.com/news/ramrez-and-zwoliski-fire-east-bengal-to-2-0-victory-over-mumbai-city-fc" target="_blank" rel="noopener noreferrer" class="text-rose-400 hover:underline">indiansuperleague.com</a></li>
+      </ul>
+      <p class="text-xs text-neutral-400 italic mt-6 pt-4 border-t border-white/10">
+        Editorial note: This short-form sports explainer is written for quick mobile reading. Verify any later match result or official update before republishing.
+      </p>
+    `
+  },
+  {
+    slug: 'gokulam-kerala-chanmari-fc-3-2-ifl-december-15-2026',
+    title: "Gokulam Kerala Fight Back to Beat Chanmari FC 3–2 in Aizawl Thriller",
+    shortTitle: "Gokulam Kerala Fight Back to Beat Chanmari FC 3–2 in",
+    metaTitle: "Gokulam Kerala Beat Chanmari FC 3–2 in Indian Football League",
+    metaDescription: "Gokulam Kerala came from behind to beat Chanmari FC 3-2 in Aizawl. Crislan scored twice and Makan Chothe added the winner.",
+    category: "Indian Football League",
+    readTime: '3 Min Read',
+    publishedDate: "15 December 2026",
+    isoDate: "2026-12-15T09:00:00+05:30",
+    author: "RAMJI247 Sports Editorial Desk",
+    heroImage: '/images/blog/ramji247online-com-15-dec-2026-a.webp',
+    heroImageAlt: "Footballers in a red kit celebrating a goal together on the pitch; illustrative AI-generated sports image.",
+    heroImageCaption: "Illustrative AI-generated sports photograph; not an official event image.",
+    heroImageWidth: 435,
+    heroImageHeight: 362,
+    summary: "Crislan da Silva scored twice as the Malabarians recovered from an early setback to claim three important points.",
+    tableOfContents: [
+      { id: "the-story", label: "The Story" },
+      { id: "a-fast-start-from-chanmari", label: "A Fast Start from Chanmari" },
+      { id: "the-turnaround-before-half-time", label: "The Turnaround Before Half-time" },
+      { id: "chanmari-made-it-tense", label: "Chanmari Made IT Tense" },
+      { id: "what-the-result-means", label: "What the Result Means" },
+      { id: "the-quick-take", label: "The Quick Take" },
+      { id: "sources", label: "Sources" }
+    ],
+    faqs: [],
+    contentHtml: `
+      <h2 id="the-story">The Story</h2>
+      <p>Gokulam Kerala returned to winning ways with a hard-fought 3–2 victory over Chanmari FC in the Indian Football League on 15 December. The match at Rajiv Gandhi Stadium in Aizawl swung several times, with the visitors having to withstand a late push and finish with ten players.</p>
+      <h2 id="a-fast-start-from-chanmari">A Fast Start from Chanmari</h2>
+      <p>Gabriel Paz scored directly from a corner inside the third minute to give the hosts an early lead. Gokulam responded with more pressure and found an equaliser through Crislan da Silva’s penalty in the 28th minute.</p>
+      <h2 id="the-turnaround-before-half-time">The Turnaround Before Half-time</h2>
+      <p>Makan Chothe headed Gokulam in front in the 35th minute. Crislan then scored again in the 54th minute to extend the advantage to 3–1.</p>
+      <h2 id="chanmari-made-it-tense">Chanmari Made IT Tense</h2>
+      <p>Aron Vanlalrinchhana reduced the deficit in the 68th minute. Gokulam later had Sachu Siby sent off in stoppage time, but the visitors held on for the win.</p>
+      <h2 id="what-the-result-means">What the Result Means</h2>
+      <p>The victory took Gokulam Kerala to 12 points from six matches, while Chanmari remained on 10 points from six games. Crislan was named Man of the Match after his two-goal contribution.</p>
+      <h2 id="the-quick-take">The Quick Take</h2>
+      <ul>
+        <li>Final score: Chanmari FC 2–3 Gokulam Kerala</li>
+        <li>Crislan da Silva: 2 goals</li>
+        <li>Makan Chothe: 1 goal</li>
+        <li>Gokulam: 12 points from 6 matches</li>
+      </ul>
+
+      <h2 id="sources">Sources</h2>
+      <ul>
+        <li>Indian Football League – Official match report, 15 December 2026: <a href="https://indianfootballleague.in/gokulam-kerala-return-to-winning-ways-with-hard-fought-win-over-chanmari-fc/" target="_blank" rel="noopener noreferrer" class="text-rose-400 hover:underline">indianfootballleague.in</a></li>
+        <li>IANS – Gokulam Kerala return to winning ways against Chanmari FC The scoreline, scorers and points totals are from the league’s match report and IANS. The photo is illustrative, not an event photograph.: <a href="https://ianslive.in/ifl-202627-gokulam-kerala-return-to-winning-ways-with-hard-fought-win-over-chanmari-fc--20261215195115" target="_blank" rel="noopener noreferrer" class="text-rose-400 hover:underline">ianslive.in</a></li>
+      </ul>
+      <p class="text-xs text-neutral-400 italic mt-6 pt-4 border-t border-white/10">
+        Editorial note: This short-form sports explainer is written for quick mobile reading. Verify any later match result or official update before republishing.
+      </p>
+    `
+  },
+  {
     slug: 'bwf-world-tour-finals-2026-wang-zhiyi-antonsen-lakshya-sen',
     title: "World Tour Finals 2026: Wang Zhiyi and Anders Antonsen Finish on Top as Lakshya Sen Falls Short",
     shortTitle: "World Tour Finals 2026: Wang Zhiyi and Anders Antonsen",
