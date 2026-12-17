@@ -22,6 +22,122 @@ export interface BlogPost {
 
 export const RAMJI5_BLOG_POSTS: BlogPost[] = [
   {
+    slug: 'imane-khelif-professional-boxing-debut-sixth-round-tko',
+    title: "Imane Khelif Wins Professional Boxing Debut with Sixth-Round Technical Knockout",
+    shortTitle: "Imane Khelif Wins Professional Boxing Debut with",
+    metaTitle: "Imane Khelif Wins Pro Boxing Debut with Sixth-Round TKO in Paris",
+    metaDescription: "Olympic champion Imane Khelif defeated France’s Elsa Hemat by sixth-round technical knockout in Paris in her professional boxing debut.",
+    category: "Boxing",
+    readTime: '3 Min Read',
+    publishedDate: "16 December 2026",
+    isoDate: "2026-12-16T14:00:00+05:30",
+    author: "RAMJI247 Sports Editorial Desk",
+    heroImage: '/images/blog/ramji247online-com-16-dec-2026-b.webp',
+    heroImageAlt: "Female boxer standing in a boxing ring between rounds; illustrative editorial image.",
+    heroImageCaption: "Illustrative editorial sports image; not an official event photograph.",
+    heroImageWidth: 434,
+    heroImageHeight: 362,
+    summary: "The Algerian Olympic champion returned to the ring in Paris and defeated France’s Elsa Hemat in her first professional bout.",
+    tableOfContents: [
+      { id: "the-story", label: "The Story" },
+      { id: "how-the-debut-unfolded", label: "How the Debut Unfolded" },
+      { id: "a-return-after-the-olympics", label: "A Return After the Olympics" },
+      { id: "what-this-means-for-her-next-chapter", label: "What This Means for Her Next Chapter" },
+      { id: "the-takeaway", label: "The Takeaway" },
+      { id: "the-quick-take", label: "The Quick Take" },
+      { id: "sources", label: "Sources" }
+    ],
+    faqs: [],
+    contentHtml: `
+      <h2 id="the-story">The Story</h2>
+      <p>Algerian Olympic boxing champion Imane Khelif made a successful professional debut in Paris on 15 December, defeating France’s Elsa Hemat by technical knockout in the sixth and final round. The victory marked Khelif’s return to competition after her gold-medal run at the Paris 2024 Olympics.</p>
+      <h2 id="how-the-debut-unfolded">How the Debut Unfolded</h2>
+      <ul>
+        <li>Khelif defeated Elsa Hemat by technical knockout in the sixth round.</li>
+        <li>The bout took place in Paris on 15 December.</li>
+        <li>Khelif had originally been scheduled to face Dutch boxer Clarida Sarabia, who withdrew for administrative reasons.</li>
+      </ul>
+      <h2 id="a-return-after-the-olympics">A Return After the Olympics</h2>
+      <p>Khelif had not competed officially for two years after winning Olympic welterweight gold in Paris in 2024. The professional debut brought her back into the ring in front of a home crowd.</p>
+      <h2 id="what-this-means-for-her-next-chapter">What This Means for Her Next Chapter</h2>
+      <p>The debut gives Khelif a first professional result to build on. Her future schedule, opponent level and progression through the professional ranks will determine how quickly she can establish herself in the paid circuit.</p>
+      <h2 id="the-takeaway">The Takeaway</h2>
+      <p>The result is a significant milestone in Khelif’s boxing career. The focus now shifts to her next opponent and how she adapts to the professional format.</p>
+      <h2 id="the-quick-take">The Quick Take</h2>
+      <ul>
+        <li>Boxer: Imane Khelif (Algeria)</li>
+        <li>Opponent: Elsa Hemat (France)</li>
+        <li>Result: Technical knockout, sixth round</li>
+        <li>Venue: Paris</li>
+        <li>Milestone: Professional debut</li>
+      </ul>
+
+      <h2 id="sources">Sources</h2>
+      <ul>
+        <li>Reuters – Olympic champion Khelif beats France’s Hemat in comeback bout, 15 December 2026: <a href="https://www.reuters.com/sports/olympic-champion-khelif-beats-frances-hemat-comeback-bout-2026-12-15/" target="_blank" rel="noopener noreferrer" class="text-rose-400 hover:underline">reuters.com</a></li>
+        <li>Al Jazeera – Imane Khelif wins first professional boxing bout, 16 December 2026 The article focuses on the sporting result and professional milestone. The image is illustrative and does not depict Imane Khelif or Elsa Hemat.: <a href="https://www.aljazeera.com/sports/2026/12/16/algerias-olympic-champion-imane-khelif-wins-first-professional-boxing-bout" target="_blank" rel="noopener noreferrer" class="text-rose-400 hover:underline">aljazeera.com</a></li>
+      </ul>
+      <p class="text-xs text-neutral-400 italic mt-6 pt-4 border-t border-white/10">Editorial format: short mobile-first sections, humanized language and a quick-facts panel. Verify subsequent updates before republishing.</p>
+    `
+  },
+  {
+    slug: 'manchester-city-bradford-5-0-carabao-cup-semi-finals-2026',
+    title: "Manchester City Sweep into Carabao Cup Semi-Finals with 5–0 Win Over Bradford",
+    shortTitle: "Manchester City Sweep into Carabao Cup Semi-Finals with",
+    metaTitle: "Manchester City Beat Bradford 5–0 to Reach Carabao Cup Semi-Finals",
+    metaDescription: "Manchester City defeated Bradford City 5-0 at the Etihad to reach the Carabao Cup semi-finals. Rayan Cherki scored and provided three assists.",
+    category: "Football",
+    readTime: '3 Min Read',
+    publishedDate: "16 December 2026",
+    isoDate: "2026-12-16T09:00:00+05:30",
+    author: "RAMJI247 Sports Editorial Desk",
+    heroImage: '/images/blog/ramji247online-com-16-dec-2026-a.webp',
+    heroImageAlt: "Football player in a stadium preparing for a match under floodlights; illustrative editorial image.",
+    heroImageCaption: "Illustrative editorial sports image; not an official event photograph.",
+    heroImageWidth: 435,
+    heroImageHeight: 362,
+    summary: "Rayan Cherki starred with a goal and three assists as City turned a quarter-final into a one-sided night at the Etihad.",
+    tableOfContents: [
+      { id: "the-story", label: "The Story" },
+      { id: "city-strike-early", label: "City Strike Early" },
+      { id: "cherki-runs-the-show", label: "Cherki Runs the Show" },
+      { id: "what-the-result-means", label: "What the Result Means" },
+      { id: "the-takeaway", label: "The Takeaway" },
+      { id: "the-quick-take", label: "The Quick Take" },
+      { id: "sources", label: "Sources" }
+    ],
+    faqs: [],
+    contentHtml: `
+      <h2 id="the-story">The Story</h2>
+      <p>Manchester City booked a place in the Carabao Cup semi-finals with a commanding 5–0 win over Bradford City on 16 December. The holders started quickly, benefited from a first-half red card for Bradford and then added three more goals after the break to complete a dominant performance.</p>
+      <h2 id="city-strike-early">City Strike Early</h2>
+      <ul>
+        <li>Nico O’Reilly opened the scoring in the second minute from a Rayan Cherki corner.</li>
+        <li>Bradford’s Matt Pennington was sent off in the seventh minute.</li>
+        <li>Rico Lewis added City’s second just after the half-hour mark.</li>
+      </ul>
+      <h2 id="cherki-runs-the-show">Cherki Runs the Show</h2>
+      <p>Rayan Aït-Nouri scored after the interval, before Cherki found the net himself. Antoine Semenyo’s effort made it 5–0. Cherki finished with a goal and three assists, according to the EFL match report.</p>
+      <h2 id="what-the-result-means">What the Result Means</h2>
+      <p>The win sends Manchester City into the semi-finals and keeps their defence of the competition on track. Bradford, from League One, battled on but were left with a difficult task after going down to ten men.</p>
+      <h2 id="the-takeaway">The Takeaway</h2>
+      <p>City combined an early breakthrough with sustained pressure. The performance also underlined Cherki’s influence in the attacking third as the holders moved one step closer to another final.</p>
+      <h2 id="the-quick-take">The Quick Take</h2>
+      <ul>
+        <li>Final score: Manchester City 5–0 Bradford City</li>
+        <li>Competition: Carabao Cup quarter-final</li>
+        <li>Rayan Cherki: 1 goal, 3 assists</li>
+        <li>Bradford: Matt Pennington sent off</li>
+      </ul>
+
+      <h2 id="sources">Sources</h2>
+      <ul>
+        <li>English Football League – Manchester City cruise into Carabao Cup semi-finals, 16 December 2026 The result, scorers and red card are based on the EFL’s official match report.: <a href="https://www.efl.com/news/2026/december/16/carabao-cup--manchester-city-cruise-into-semi-finals/" target="_blank" rel="noopener noreferrer" class="text-rose-400 hover:underline">efl.com</a></li>
+      </ul>
+      <p class="text-xs text-neutral-400 italic mt-6 pt-4 border-t border-white/10">Editorial format: short mobile-first sections, humanized language and a quick-facts panel. Verify subsequent updates before republishing.</p>
+    `
+  },
+  {
     slug: 'east-bengal-mumbai-city-2-0-isl-december-2026',
     title: "East Bengal’s Five-Minute Burst Leaves Mumbai City Searching for Answers",
     shortTitle: "East Bengal’s Five-Minute Burst Leaves Mumbai City",
