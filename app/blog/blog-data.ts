@@ -22,6 +22,118 @@ export interface BlogPost {
 
 export const RAMJI5_BLOG_POSTS: BlogPost[] = [
   {
+    slug: 'kajal-dhaka-vinesh-phogat-haryana-trials-2026',
+    title: "Kajal Dhaka Stuns Vinesh Phogat at Haryana Trials, Then Reaches the Final",
+    shortTitle: "Kajal Dhaka Stuns Vinesh Phogat at Haryana Trials, Then",
+    metaTitle: "Kajal Dhaka Beats Vinesh Phogat at Haryana Wrestling Trials",
+    metaDescription: "Kajal Dhaka pinned Vinesh Phogat in the 55kg quarter-final at Haryana trials, before Pooja Gehlot won the final 12-1.",
+    category: "Wrestling",
+    readTime: '3 Min Read',
+    publishedDate: "17 December 2026",
+    isoDate: "2026-12-17T14:00:00+05:30",
+    author: "RAMJI247 Sports Editorial Desk",
+    heroImage: '/images/blog/ramji247online-com-17-dec-2026-b.webp',
+    heroImageAlt: "Illustrative sports editorial image relevant to wrestling • senior selection trials SOURCE & EDITORIAL NOTE • The Indian Express – Kajal Dhaka: The girl who defeated Vinesh Phogat Result and bout sequence are based on reporting from the Haryana trials held on 16 December 2026. This was a state selection trial, not an international championship.",
+    heroImageCaption: "Illustrative AI-generated sports image; not an official event photograph.",
+    heroImageWidth: 428,
+    heroImageHeight: 356,
+    summary: "The 20-year-old pinned the Olympian in the 55kg quarter-final, but Pooja Gehlot won the final by technical superiority.",
+    tableOfContents: [
+      { id: "the-story", label: "The Story" },
+      { id: "the-upset-moment", label: "The Upset Moment" },
+      { id: "kajal-kept-moving", label: "Kajal Kept Moving" },
+      { id: "pooja-gehlot-won-the-final", label: "Pooja Gehlot Won the Final" },
+      { id: "why-this-story-matters", label: "Why This Story Matters" },
+      { id: "the-takeaway", label: "The Takeaway" },
+      { id: "the-quick-take", label: "The Quick Take" },
+      { id: "sources", label: "Sources" }
+    ],
+    faqs: [],
+    contentHtml: `
+      <h2 id="the-story">The Story</h2>
+      <p>A breakthrough moment arrived at the Haryana senior wrestling selection trials in Rohtak on 16 December. Kajal Dhaka, competing in her first senior trials, defeated Vinesh Phogat in the 55kg quarter-final with a pin after trailing 0–4.</p>
+      <h2 id="the-upset-moment">The Upset Moment</h2>
+      <p>Kajal used a hip toss to turn the bout around and pinned Vinesh before the Olympian could recover. The result ended Vinesh’s run at the state trials.</p>
+      <h2 id="kajal-kept-moving">Kajal Kept Moving</h2>
+      <p>The 20-year-old followed the quarter-final win by defeating Manjeet in the semi-final. Her run to the final made the result more than a single upset.</p>
+      <h2 id="pooja-gehlot-won-the-final">Pooja Gehlot Won the Final</h2>
+      <p>Kajal’s run ended against Pooja Gehlot, the 2022 Commonwealth Games bronze medallist. Pooja won 12–1 by technical superiority. Kajal said she was disappointed not to win but would learn from the experience.</p>
+      <h2 id="why-this-story-matters">Why This Story Matters</h2>
+      <p>Senior trials are a demanding test for wrestlers moving through the age-group system. A win over a well-known opponent brings attention, but selection depends on the full competition and the applicable pathway.</p>
+      <h2 id="the-takeaway">The Takeaway</h2>
+      <p>Kajal’s win over Vinesh was the headline moment, but Pooja Gehlot took the title. The trials showed how quickly new names can emerge.</p>
+      <h2 id="the-quick-take">The Quick Take</h2>
+      <ul>
+        <li>Event: Haryana senior state trials</li>
+        <li>Weight category: 55kg</li>
+        <li>Kajal pinned Vinesh in quarter-final</li>
+        <li>Pooja Gehlot won final 12–1</li>
+      </ul>
+
+      <h2 id="sources">Sources</h2>
+      <ul>
+        <li>indianexpress.com: <a href="https://indianexpress.com/article/sports/kajal-dhaka-defeated-vinesh-phogat-final-loss-haryana-trials-11009040/" target="_blank" rel="noopener noreferrer" class="text-rose-400 hover:underline">indianexpress.com</a></li>
+      </ul>
+      <p class="text-xs text-neutral-400 italic mt-6 pt-4 border-t border-white/10">Editorial note: Concise factual explainer prepared on 17 December 2026. Featured image is illustrative.</p>
+    `
+  },
+  {
+    slug: 'kila-raipur-rural-olympics-punjab-december-2026',
+    title: "Kila Raipur Rural Olympics Begin Today: Traditional Sports Put Punjab’s Sporting Culture in Focus",
+    shortTitle: "Kila Raipur Rural Olympics Begin Today: Traditional",
+    metaTitle: "Kila Raipur Rural Olympics 2026: Dates, History and Highlights",
+    metaDescription: "Kila Raipur Rural Olympics run from December 17 to 19, 2026. Explore the event’s history, traditional sports and animal-welfare safeguards.",
+    category: "Punjab Sports",
+    readTime: '3 Min Read',
+    publishedDate: "17 December 2026",
+    isoDate: "2026-12-17T09:00:00+05:30",
+    author: "RAMJI247 Sports Editorial Desk",
+    heroImage: '/images/blog/ramji247online-com-17-dec-2026-a.webp',
+    heroImageAlt: "Illustrative sports editorial image relevant to punjab sports • rural olympics SOURCE & EDITORIAL NOTE • The Tribune – Over 100 register for Kila Raipur races Event dates and registrations are based on coverage published on 17 December 2026. This article notes animal-welfare concerns and does not endorse unsafe treatment of animals.",
+    heroImageCaption: "Illustrative AI-generated sports image; not an official event photograph.",
+    heroImageWidth: 429,
+    heroImageHeight: 356,
+    summary: "The three-day event runs from December 17 to 19, with more than 100 registrations reported for traditional bullock-cart races.",
+    tableOfContents: [
+      { id: "the-story", label: "The Story" },
+      { id: "why-kila-raipur-is-famous", label: "Why Kila Raipur Is Famous" },
+      { id: "what-is-happening-this-year", label: "What Is Happening This Year?" },
+      { id: "a-sensitive-part-of-the-discussion", label: "A Sensitive Part of the Discussion" },
+      { id: "why-the-event-still-matters", label: "Why the Event Still Matters" },
+      { id: "the-takeaway", label: "The Takeaway" },
+      { id: "the-quick-take", label: "The Quick Take" },
+      { id: "sources", label: "Sources" }
+    ],
+    faqs: [],
+    contentHtml: `
+      <h2 id="the-story">The Story</h2>
+      <p>Punjab’s sporting calendar has a major cultural fixture this week. The Kila Raipur Rural Olympics are scheduled from December 17 to 19, bringing traditional competitions and rural sporting heritage into focus.</p>
+      <h2 id="why-kila-raipur-is-famous">Why Kila Raipur Is Famous</h2>
+      <p>The Rural Olympics began in 1933. Bullock-cart races became one of the event’s defining attractions in 1940, helping the festival develop a distinct place in Punjab’s sporting identity.</p>
+      <h2 id="what-is-happening-this-year">What Is Happening This Year?</h2>
+      <p>More than 100 participants had registered for the bullock-cart races ahead of the three-day event, according to a report published on 17 December.</p>
+      <h2 id="a-sensitive-part-of-the-discussion">A Sensitive Part of the Discussion</h2>
+      <p>Bullock-cart races were discontinued in 2014 amid animal-welfare concerns. Their revival has been accompanied by stated safeguards, including a prohibition on using sticks to drive the bulls. Animal welfare and safe event management remain important.</p>
+      <h2 id="why-the-event-still-matters">Why the Event Still Matters</h2>
+      <p>Kila Raipur brings villages, athletes, farmers and spectators together and keeps attention on rural sporting traditions that are not always visible in mainstream professional sport.</p>
+      <h2 id="the-takeaway">The Takeaway</h2>
+      <p>The 2026 edition runs for three days. Its cultural significance is clear, while responsible organisation and animal-welfare safeguards remain essential.</p>
+      <h2 id="the-quick-take">The Quick Take</h2>
+      <ul>
+        <li>Dates: 17–19 December 2026</li>
+        <li>Rural Olympics began: 1933</li>
+        <li>Bullock-cart races became a feature: 1940</li>
+        <li>More than 100 registrations reported</li>
+      </ul>
+
+      <h2 id="sources">Sources</h2>
+      <ul>
+        <li>tribuneindia.com: <a href="https://www.tribuneindia.com/news/over-100-register-for-bullock-cart-races-at-historic-kila-raipur-rural-olympics/" target="_blank" rel="noopener noreferrer" class="text-rose-400 hover:underline">tribuneindia.com</a></li>
+      </ul>
+      <p class="text-xs text-neutral-400 italic mt-6 pt-4 border-t border-white/10">Editorial note: Concise factual explainer prepared on 17 December 2026. Featured image is illustrative.</p>
+    `
+  },
+  {
     slug: 'imane-khelif-professional-boxing-debut-sixth-round-tko',
     title: "Imane Khelif Wins Professional Boxing Debut with Sixth-Round Technical Knockout",
     shortTitle: "Imane Khelif Wins Professional Boxing Debut with",
