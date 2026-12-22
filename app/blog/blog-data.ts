@@ -22,6 +22,322 @@ export interface BlogPost {
 
 export const RAMJI5_BLOG_POSTS: BlogPost[] = [
   {
+    slug: 'bcci-bank-cyberattack-392-crore-reversed-december-2026',
+    title: "BCCI Confirms ₹3.92 Crore Reversal After Bank Cyberattack: What the Official Statement Says",
+    shortTitle: "BCCI Confirms ₹3.92 Crore Reversal After Bank...",
+    metaTitle: "BCCI Confirms ₹3.92 Crore Reversal After Cyberattack",
+    metaDescription: "The BCCI says Bank of Maharashtra reversed ₹3.92 crore debited during a cyber incident and that the board suffered no financial loss.",
+    category: "Sports Governance & Cybersecurity",
+    readTime: '3 Min Read',
+    publishedDate: "21 December 2026",
+    isoDate: "2026-12-21T14:00:00+05:30",
+    author: "RAMJI247 Sports Editorial Desk",
+    heroImage: '/images/blog/ramji247online-com-2026-12-21-1.webp',
+    heroImageAlt: "BCCI secretary Devajit Saikia speaking to the media",
+    heroImageCaption: "Illustrative visual generated for this article — not a documentary photograph.",
+    heroImageWidth: 297,
+    heroImageHeight: 285,
+    summary: "The BCCI says Bank of Maharashtra reversed ₹3.92 crore debited during a cyber incident and that the board suffered no financial loss.",
+    tableOfContents: [
+      { id: "overview", label: "Overview" },
+      { id: "what-the-bcci-confirmed", label: "What the BCCI confirmed" },
+      { id: "why-the-update-matters", label: "Why the update matters" },
+      { id: "what-is-still-under-investigation", label: "What is still under investigation" },
+      { id: "a-useful-takeaway-for-readers", label: "A useful takeaway for readers" },
+      { id: "quick-takeaways", label: "Quick Takeaways" },
+      { id: "sources", label: "Sources" }
+    ],
+    faqs: [],
+    contentHtml: `
+      <h2 id="overview">Overview</h2>
+      <p>A cyber incident involving Bank of Maharashtra put the spotlight on financial security in Indian sport. In a statement dated December 20, the BCCI said the bank had reversed the full ₹3.92 crore debited from its account during the incident. The board said it had suffered no financial loss.</p>
+      <h2 id="what-the-bcci-confirmed">What the BCCI confirmed</h2>
+      <p>The BCCI said the cyberattack targeted the bank’s systems and that the bank was investigating. It also said its payment process requires multiple levels of approval, including two authorised signatories before a payment is released.</p>
+      <h2 id="why-the-update-matters">Why the update matters</h2>
+      <p>Sports organisations handle large payments involving teams, vendors, events and operations. A security incident involving a major institution is a reminder that payment controls, monitoring and clear communication are essential.</p>
+      <h2 id="what-is-still-under-investigation">What is still under investigation</h2>
+      <p>The BCCI’s statement describes its position and the reversal of the amount. It does not mean the bank’s wider investigation is complete. Readers should distinguish the board’s official statement from details that remain subject to investigation.</p>
+      <h2 id="a-useful-takeaway-for-readers">A useful takeaway for readers</h2>
+      <p>Never treat a message, screenshot or social-media post as proof that a payment is genuine. Verify financial updates through the organisation’s official website or a recognised news outlet. Do not share OTPs, passwords or banking credentials with anyone.</p>
+      <h2 id="quick-takeaways">Quick Takeaways</h2>
+      <ul>
+        <li>BCCI said ₹3.92 crore was reversed by Bank of Maharashtra.</li>
+        <li>The board said it suffered no financial loss.</li>
+        <li>The bank’s investigation was continuing when the BCCI issued its statement.</li>
+      </ul>
+
+      <h2 id="sources">Sources</h2>
+      <ul>
+        <li>BCCI — Official statement on Bank of Maharashtra cyberattack: <a href="https://www.bcci.tv/news/article/bcci-statement-on-bank-of-maharashtra-cyber-attack" target="_blank" rel="noopener noreferrer" class="text-rose-400 hover:underline">www.bcci.tv</a></li>
+        <li>The Indian Express — Report on the cyber incident: <a href="https://indianexpress.com/article/sports/cricket/bcci-cyber-attack-bank-of-maharashtra-pune-3-92-crore-reversed-11013634/" target="_blank" rel="noopener noreferrer" class="text-rose-400 hover:underline">indianexpress.com</a></li>
+      </ul>
+      <p class="text-xs text-neutral-400 italic mt-6 pt-4 border-t border-white/10">This article is an independent informational sports summary verified against the cited reporting. Please check official tournament boards for any subsequent schedule or squad updates.</p>
+    `
+  },
+  {
+    slug: 'jay-shah-cricket-global-expansion-160-countries-la-2028',
+    title: "Jay Shah Sets a Bigger Target for Cricket: 160 Countries and the LA 2028 Olympic Opportunity",
+    shortTitle: "Jay Shah Sets a Bigger Target for Cricket: 160...",
+    metaTitle: "Jay Shah Targets 160 Countries for Cricket | LA 2028",
+    metaDescription: "ICC chair Jay Shah says cricket can expand from 110 to 160 countries, with the Los Angeles 2028 Olympics offering a major opportunity for global growth.",
+    category: "Cricket Business & Global Game",
+    readTime: '3 Min Read',
+    publishedDate: "21 December 2026",
+    isoDate: "2026-12-21T09:00:00+05:30",
+    author: "RAMJI247 Sports Editorial Desk",
+    heroImage: '/images/blog/ramji247online-com-2026-12-21-2.webp',
+    heroImageAlt: "ICC chairman Jay Shah at a cricket administration event",
+    heroImageCaption: "Illustrative visual generated for this article — not a documentary photograph.",
+    heroImageWidth: 297,
+    heroImageHeight: 285,
+    summary: "ICC chair Jay Shah says cricket can expand from 110 to 160 countries, with the Los Angeles 2028 Olympics offering a major opportunity for global growth.",
+    tableOfContents: [
+      { id: "overview", label: "Overview" },
+      { id: "why-this-matters-now", label: "Why this matters now" },
+      { id: "the-160-country-ambition", label: "The 160-country ambition" },
+      { id: "what-the-la-2028-window-could-change", label: "What the LA 2028 window could change" },
+      { id: "the-real-test", label: "The real test" },
+      { id: "quick-takeaways", label: "Quick Takeaways" },
+      { id: "sources", label: "Sources" }
+    ],
+    faqs: [],
+    contentHtml: `
+      <h2 id="overview">Overview</h2>
+      <p>Cricket is already a global game, but the ICC wants it to reach many more countries. On December 21, 2026, ICC chairman Jay Shah spoke about an ambition to grow the sport’s reach from around 110 countries to 160.</p>
+      <p>The biggest near-term opportunity is cricket’s return to the Olympic Games at Los Angeles 2028.</p>
+      <h2 id="why-this-matters-now">Why this matters now</h2>
+      <p>Cricket’s Olympic return is more than a headline. It gives the sport a chance to meet new audiences, attract young athletes and build stronger pathways in countries where cricket is still developing. Olympic visibility can also help national boards make a stronger case for facilities, coaching and grassroots programmes.</p>
+      <h2 id="the-160-country-ambition">The 160-country ambition</h2>
+      <p>The target is ambitious. Reaching more countries will require more than broadcasting big international matches.</p>
+      <p>Emerging teams need regular competition, qualified coaches, accessible equipment and dependable funding.</p>
+      <p>The ICC’s Associate Members will be central to that work.</p>
+      <h2 id="what-the-la-2028-window-could-change">What the LA 2028 window could change</h2>
+      <p>The Olympics can introduce cricket to fans who may not follow the sport’s traditional formats. A clear, fast T20 product may help, but long-term growth will depend on school programmes, local leagues and consistent international fixtures.</p>
+      <h2 id="the-real-test">The real test</h2>
+      <p>The next two years will show whether the Olympic spotlight becomes a lasting development plan. More participating nations, better pathways for women and youth, and competitive international calendars will matter more than slogans.</p>
+      <h2 id="quick-takeaways">Quick Takeaways</h2>
+      <ul>
+        <li>ICC chairman Jay Shah has spoken about expanding cricket’s reach from 110 to 160 countries.</li>
+        <li>Cricket is set to return to the Olympic Games at Los Angeles 2028.</li>
+        <li>Grassroots access and regular competition will decide whether expansion lasts.</li>
+      </ul>
+
+      <h2 id="sources">Sources</h2>
+      <ul>
+        <li>The Indian Express — Jay Shah outlines global cricket ambition: <a href="https://indianexpress.com/article/sports/cricket/jay-shah-says-he-wants-to-make-cricket-a-bigger-global-sport-than-football-11014939/" target="_blank" rel="noopener noreferrer" class="text-rose-400 hover:underline">indianexpress.com</a></li>
+        <li>ICC — Chair profile and Olympic pathway: <a href="https://www.icc-cricket.com/about/the-icc/structure/chairman" target="_blank" rel="noopener noreferrer" class="text-rose-400 hover:underline">www.icc-cricket.com</a></li>
+      </ul>
+      <p class="text-xs text-neutral-400 italic mt-6 pt-4 border-t border-white/10">This article is an independent informational sports summary verified against the cited reporting. Please check official tournament boards for any subsequent schedule or squad updates.</p>
+    `
+  },
+  {
+    slug: 'ispl-season-4-chennai-singams-hyderabad-december-2026',
+    title: "Chennai Chase in 4.2 Overs as ISPL Season 4 Delivers Two Big Wins",
+    shortTitle: "Chennai Chase in 4.2 Overs as ISPL Season 4 Delivers...",
+    metaTitle: "Chennai Chase in 4.2 Overs as ISPL Season 4 Delivers Two Big",
+    metaDescription: "Chennai Singams chased 74 in 4.2 overs while Falcon Risers Hyderabad beat Kolkata by 35 runs in ISPL Season 4.",
+    category: "Cricket",
+    readTime: '3 Min Read',
+    publishedDate: "19 December 2026",
+    isoDate: "2026-12-19T14:00:00+05:30",
+    author: "RAMJI247 Sports Editorial Desk",
+    heroImage: '/images/blog/ramji247online-com-2026-12-19-3.webp',
+    heroImageAlt: "Chennai Chase in 4.2 Overs as ISPL Season 4 Delivers Two Big Wins",
+    heroImageCaption: "Topic-specific editorial illustration created for this article.",
+    heroImageWidth: 1200,
+    heroImageHeight: 520,
+    summary: "Chennai Singams chased 74 in 4.2 overs while Falcon Risers Hyderabad beat Kolkata by 35 runs in ISPL Season 4.",
+    tableOfContents: [
+      { id: "overview", label: "Overview" },
+      { id: "chennai-make-a-74-run-chase-look-easy", label: "Chennai make a 74-run chase look easy" },
+      { id: "hyderabad-win-the-second-game", label: "Hyderabad win the second game" },
+      { id: "why-the-results-matter", label: "Why the results matter" },
+      { id: "the-street-cricket-angle", label: "The street-cricket angle" },
+      { id: "quick-takeaways", label: "Quick Takeaways" },
+      { id: "sources", label: "Sources" }
+    ],
+    faqs: [],
+    contentHtml: `
+      <h2 id="overview">Overview</h2>
+      <p>The Indian Street Premier League served up two very different but equally emphatic results. Chennai Singams raced through a small target, while Falcon Risers Hyderabad defended a bigger total with control.</p>
+      <h2 id="chennai-make-a-74-run-chase-look-easy">Chennai make a 74-run chase look easy</h2>
+      <p>Delhi Superheros posted 73/5 in their 10 overs. Chennai reached 79/1 in only 4.2 overs, winning by nine wickets with 34 balls unused. Ketan Mhatre made 35 not out from 14 balls, while Jagannath Sarkar struck 29 not out from just seven.</p>
+      <h2 id="hyderabad-win-the-second-game">Hyderabad win the second game</h2>
+      <p>Falcon Risers Hyderabad scored 120/9 before restricting Tiigers of Kolkata to 85/8. Darshan Bandekar took three wickets for Kolkata, but Hyderabad’s bowlers shared the work and secured a 35-run victory.</p>
+      <h2 id="why-the-results-matter">Why the results matter</h2>
+      <p>In a 10-over format, the margin for error is tiny. Chennai’s chase showed how quickly a batting side can take control, while Hyderabad’s result showed the value of setting a competitive total and taking wickets at regular intervals.</p>
+      <h2 id="the-street-cricket-angle">The street-cricket angle</h2>
+      <p>ISPL’s stadium-based tennis-ball format gives a different route into organised cricket. It brings familiar street-cricket energy into a structured competition and gives emerging players a platform to perform under lights.</p>
+      <h2 id="quick-takeaways">Quick Takeaways</h2>
+      <ul>
+        <li>Chennai Singams won by nine wickets, chasing 74 in 4.2 overs.</li>
+        <li>Ketan Mhatre hit 35 not out from 14 balls.</li>
+        <li>Falcon Risers Hyderabad beat Tiigers of Kolkata by 35 runs.</li>
+      </ul>
+
+      <h2 id="sources">Sources</h2>
+      <ul>
+        <li>The Tribune: <a href="https://www.tribuneindia.com/news/sports/ispl-season-4-chennai-singams-crush-delhi-superheroes-in-4-2-overs-falcon-risers-hyderabad-beat-tiigers-of-kolkata/" target="_blank" rel="noopener noreferrer" class="text-rose-400 hover:underline">www.tribuneindia.com</a></li>
+        <li>Times of India: <a href="https://timesofindia.indiatimes.com/sports/cricket/news/ispl-chennai-singams-thrash-delhi-superheros-hyderabad-beat-kolkata/articleshow/136866804.cms" target="_blank" rel="noopener noreferrer" class="text-rose-400 hover:underline">timesofindia.indiatimes.com</a></li>
+      </ul>
+      <p class="text-xs text-neutral-400 italic mt-6 pt-4 border-t border-white/10">This article is an independent informational sports summary verified against the cited reporting. Please check official tournament boards for any subsequent schedule or squad updates.</p>
+    `
+  },
+  {
+    slug: 'cricket-medical-team-rescue-dambulla-groundstaff',
+    title: "A Rain Break Became a Life-Saving Moment:",
+    shortTitle: "A Rain Break Became a Life-Saving Moment:",
+    metaTitle: "A Rain Break Became a Life-Saving Moment: Cricket Staff Step",
+    metaDescription: "Australian and Sri Lankan team medical staff helped a collapsed ground worker during the rain-hit women’s ODI in Dambulla. Here’s why the moment matters.",
+    category: "Cricket",
+    readTime: '3 Min Read',
+    publishedDate: "19 December 2026",
+    isoDate: "2026-12-19T09:00:00+05:30",
+    author: "RAMJI247 Sports Editorial Desk",
+    heroImage: '/images/blog/ramji247online-com-2026-12-19-4.webp',
+    heroImageAlt: "A Rain Break Became a Life-Saving Moment:",
+    heroImageCaption: "Illustrative editorial image for this article.",
+    heroImageWidth: 1200,
+    heroImageHeight: 675,
+    summary: "Australian and Sri Lankan team medical staff helped a collapsed ground worker during the rain-hit women’s ODI in Dambulla. Here’s why the moment matters.",
+    tableOfContents: [
+      { id: "cricket-staff-step-in-at-dambulla", label: "Cricket Staff Step In at Dambulla" },
+      { id: "what-happened", label: "What happened" },
+      { id: "a-response-that-crossed-team-lines", label: "A response that crossed team lines" },
+      { id: "the-bigger-takeaway", label: "The bigger takeaway" },
+      { id: "why-readers-should-remember-it", label: "Why readers should remember it" },
+      { id: "quick-takeaways", label: "Quick Takeaways" },
+      { id: "sources", label: "Sources" }
+    ],
+    faqs: [],
+    contentHtml: `
+      <h2 id="cricket-staff-step-in-at-dambulla">Cricket Staff Step In at Dambulla</h2>
+      <p>A rain interruption in Dambulla turned into a moment that mattered far beyond the scorecard.</p>
+      <p>Medical staff from Australia and Sri Lanka rushed to help a ground staff member who collapsed during the women’s ODI.</p>
+      <p>Editorial illustration generated for this article; not an official match photograph.</p>
+      <h2 id="what-happened">What happened</h2>
+      <p>The incident took place during the rain break in the second ODI between Australia and Sri Lanka. The ground worker collapsed and received immediate attention from medical personnel around the teams.</p>
+      <h2 id="a-response-that-crossed-team-lines">A response that crossed team lines</h2>
+      <p>Reports say Australian and Sri Lankan staff helped stabilise the man before he was taken to hospital. Sri Lanka Cricket later thanked Cricket Australia for the quick response. The ground worker was reported to be stable and receiving treatment.</p>
+      <h2 id="the-bigger-takeaway">The bigger takeaway</h2>
+      <p>Sport is built around competition, but moments like this show the value of preparation, medical support and people acting quickly. The people who maintain a venue are part of the match-day team too.</p>
+      <h2 id="why-readers-should-remember-it">Why readers should remember it</h2>
+      <p>A match result can be forgotten quickly. A life-saving response is different. It is a reminder that every major sporting event needs trained medical teams and clear emergency procedures.</p>
+      <h2 id="quick-takeaways">Quick Takeaways</h2>
+      <ul>
+        <li>The incident happened during a rain interruption in Dambulla.</li>
+        <li>Both teams’ medical staff helped the collapsed ground worker.</li>
+        <li>Sri Lanka Cricket formally thanked Cricket Australia.</li>
+      </ul>
+
+      <h2 id="sources">Sources</h2>
+      <ul>
+        <li>ABC News: <a href="https://www.abc.net.au/news/2026-12-19/australia-sri-lanka-odi-rained-out-medical-emergency/107519542" target="_blank" rel="noopener noreferrer" class="text-rose-400 hover:underline">www.abc.net.au</a></li>
+        <li>Newswire: <a href="https://www.newswire.lk/2026/12/19/slc-thanks-australian-medical-staff-for-helping-save-ground-staff-members-life/" target="_blank" rel="noopener noreferrer" class="text-rose-400 hover:underline">www.newswire.lk</a></li>
+      </ul>
+      <p class="text-xs text-neutral-400 italic mt-6 pt-4 border-t border-white/10">This article is an independent informational sports summary verified against the cited reporting. Please check official tournament boards for any subsequent schedule or squad updates.</p>
+    `
+  },
+  {
+    slug: 'harmanpreet-kaur-110-india-women-south-africa-1st-odi-2026',
+    title: "Harmanpreet’s 110 Sets the Tone as India Women Take Control in Paarl",
+    shortTitle: "Harmanpreet’s 110 Sets the Tone as India Women Take...",
+    metaTitle: "Harmanpreet’s 110 Sets the Tone as India Women Take Control in Paarl",
+    metaDescription: "Harmanpreet Kaur scored 110 as India Women beat South Africa by 80 runs in the first ODI at Paarl, taking a 1-0 lead in the series.",
+    category: "Women’S Cricket",
+    readTime: '3 Min Read',
+    publishedDate: "18 December 2026",
+    isoDate: "2026-12-18T14:00:00+05:30",
+    author: "RAMJI247 Sports Editorial Desk",
+    heroImage: '/images/blog/ramji247online-com-2026-12-18-5.webp',
+    heroImageAlt: "Harmanpreet’s 110 Sets the Tone as India Women Take Control in Paarl",
+    heroImageCaption: "Illustrative cricket action photograph; not a photograph from the India–South Africa women’s ODI.",
+    heroImageWidth: 680,
+    heroImageHeight: 382,
+    summary: "Harmanpreet Kaur scored 110 as India Women beat South Africa by 80 runs in the first ODI at Paarl, taking a 1-0 lead in the series.",
+    tableOfContents: [
+      { id: "overview", label: "Overview" },
+      { id: "why-it-matters", label: "Why It Matters" },
+      { id: "quick-takeaways", label: "Quick Takeaways" },
+      { id: "sources", label: "Sources" }
+    ],
+    faqs: [],
+    contentHtml: `
+      <h2 id="overview">Overview</h2>
+      <p>India Women have started their South Africa ODI campaign with a strong statement. A century from Harmanpreet Kaur and a disciplined bowling effort combined to deliver a convincing opening win.</p>
+      <p>India posted 286 all out in 48.2 overs at Boland Park, Paarl. Harmanpreet was the anchor, scoring 110 from 103 deliveries with nine fours and two sixes. The innings was especially important because India had lost early wickets and needed someone to rebuild before accelerating.</p>
+      <p>Jemimah Rodrigues contributed 48, while Smriti Mandhana made 40 and Deepti Sharma added 32. Their partnerships helped India recover from an uneven start and put a competitive total on the board.</p>
+      <p>South Africa’s reply ended at 206 in 44.5 overs. Sayali Satghare and Sree Charani claimed three wickets each, helping India keep the chase under pressure. Sune Luus top-scored for the hosts with 55, but the required rate continued to rise.</p>
+      <p>The 80-run result gives India a 1-0 lead in the three-match series. The next match becomes an opportunity to press the advantage, while South Africa will need a more complete batting effort.</p>
+      <h2 id="why-it-matters">Why It Matters</h2>
+      <p>This was a useful team performance, not a one-player story. Harmanpreet supplied the innings’ backbone, but the bowlers completed the job. India will want the same balance in the next ODI.</p>
+      <h2 id="quick-takeaways">Quick Takeaways</h2>
+      <ul>
+        <li>India Women: 286 all out</li>
+        <li>South Africa Women: 206 all out</li>
+        <li>Harmanpreet Kaur: 110 off 103 balls</li>
+        <li>India lead the three-match series 1-0</li>
+      </ul>
+
+      <h2 id="sources">Sources</h2>
+      <ul>
+        <li>Mumbai Indians match report: <a href="https://www.mumbaiindians.com/news/harmanpreet-kaur-ton-sets-up-dominant-win-for-india-over-south-africa-in-1st-odi" target="_blank" rel="noopener noreferrer" class="text-rose-400 hover:underline">www.mumbaiindians.com</a></li>
+        <li>Times of India report: <a href="https://timesofindia.indiatimes.com/sports/cricket/news/harmanpreet-kaurs-century-bowlers-dominance-power-india-to-80-run-win-over-south-africa-in-1st-odi/articleshow/136796580.cms" target="_blank" rel="noopener noreferrer" class="text-rose-400 hover:underline">timesofindia.indiatimes.com</a></li>
+      </ul>
+      <p class="text-xs text-neutral-400 italic mt-6 pt-4 border-t border-white/10">This article is an independent informational sports summary verified against the cited reporting. Please check official tournament boards for any subsequent schedule or squad updates.</p>
+    `
+  },
+  {
+    slug: 'rohit-sharma-179-india-sri-lanka-odi-series-decider-2026',
+    title: "Rohit Sharma’s 179 Brings India Back — Ahmedabad Now Decides the Series",
+    shortTitle: "Rohit Sharma’s 179 Brings India Back — Ahmedabad Now...",
+    metaTitle: "Rohit Sharma’s 179 Brings India Back — Ahmedabad Now Decides the Series",
+    metaDescription: "Rohit Sharma’s 179 powered India to a 96-run win over Sri Lanka, levelling the ODI series 1-1 before the Ahmedabad decider on December 19, 2026.",
+    category: "India Men",
+    readTime: '3 Min Read',
+    publishedDate: "18 December 2026",
+    isoDate: "2026-12-18T09:00:00+05:30",
+    author: "RAMJI247 Sports Editorial Desk",
+    heroImage: '/images/blog/ramji247online-com-2026-12-18-6.webp',
+    heroImageAlt: "Rohit Sharma’s 179 Brings India Back — Ahmedabad Now Decides the Series",
+    heroImageCaption: "Rohit Sharma batting for India. Archive photograph; not a photograph from the December 16 match.",
+    heroImageWidth: 731,
+    heroImageHeight: 731,
+    summary: "Rohit Sharma’s 179 powered India to a 96-run win over Sri Lanka, levelling the ODI series 1-1 before the Ahmedabad decider on December 19, 2026.",
+    tableOfContents: [
+      { id: "overview", label: "Overview" },
+      { id: "why-it-matters", label: "Why It Matters" },
+      { id: "quick-takeaways", label: "Quick Takeaways" },
+      { id: "sources", label: "Sources" }
+    ],
+    faqs: [],
+    contentHtml: `
+      <h2 id="overview">Overview</h2>
+      <p>One innings changed the mood of the series. After losing the opener, India answered in Bengaluru with a huge total and a commanding win — and now the contest is perfectly set up for a final-match finish.</p>
+      <p>India made 397/8 in the second ODI at M. Chinnaswamy Stadium. Rohit Sharma led the charge with 179 from 122 balls, striking 16 fours and 11 sixes. It was his 37th ODI century and a major response after India’s opening-match defeat.</p>
+      <p>Rohit and Shubman Gill gave India a strong start with a 143-run opening partnership. Gill made 52, while Ishan Kishan added 64 to keep the scoring moving after the openers were separated.</p>
+      <p>Sri Lanka did not go quietly. Dunith Wellalage scored 94 and Wanindu Hasaranga made 58, briefly giving the chase life.</p>
+      <p>India, however, regained control and bowled Sri Lanka out for 301 in 39.4 overs. Mohammed Siraj took three wickets.</p>
+      <p>The 96-run victory levelled the three-match series at 1-1. The deciding ODI is scheduled for December 19 in Ahmedabad. That gives both teams one clear opportunity: win the final game and take the series.</p>
+      <h2 id="why-it-matters">Why It Matters</h2>
+      <p>The biggest takeaway is not only Rohit’s score. India’s top order has shown it can build a match-winning total, but the decider will test whether the bowling group can control the middle overs against a Sri Lankan side that has already shown it can chase a large target.</p>
+      <h2 id="quick-takeaways">Quick Takeaways</h2>
+      <ul>
+        <li>India: 397/8 in 50 overs</li>
+        <li>Sri Lanka: 301 all out in 39.4 overs</li>
+        <li>Rohit Sharma: 179 off 122 balls</li>
+        <li>Series level: 1-1; decider in Ahmedabad on December 19</li>
+      </ul>
+
+      <h2 id="sources">Sources</h2>
+      <ul>
+        <li>Reuters match report: <a href="https://www.reuters.com/sports/cricket/rohit-runs-riot-against-sri-lanka-india-roar-back-level-series-2026-12-16/" target="_blank" rel="noopener noreferrer" class="text-rose-400 hover:underline">www.reuters.com</a></li>
+        <li>BCCI official scorecard: <a href="https://www.bcci.tv/matches/ee1fba4f-cc43-4e48-bdfb-82ebed42b075/india-vs-sri-lanka/match-details" target="_blank" rel="noopener noreferrer" class="text-rose-400 hover:underline">www.bcci.tv</a></li>
+      </ul>
+      <p class="text-xs text-neutral-400 italic mt-6 pt-4 border-t border-white/10">This article is an independent informational sports summary verified against the cited reporting. Please check official tournament boards for any subsequent schedule or squad updates.</p>
+    `
+  },
+  {
     slug: 'kajal-dhaka-vinesh-phogat-haryana-trials-2026',
     title: "Kajal Dhaka Stuns Vinesh Phogat at Haryana Trials, Then Reaches the Final",
     shortTitle: "Kajal Dhaka Stuns Vinesh Phogat at Haryana Trials, Then",
@@ -353,7 +669,7 @@ export const RAMJI5_BLOG_POSTS: BlogPost[] = [
 
       <h2 id="sources">Sources</h2>
       <ul>
-        <li>Indian Football League – Official match report, 15 December 2026: <a href="https://indianfootballleague.in/gokulam-kerala-return-to-winning-ways-with-hard-fought-win-over-chanmari-fc/" target="_blank" rel="noopener noreferrer" class="text-rose-400 hover:underline">indianfootballleague.in</a></li>
+        <li>Indian Football League – Official match report, 15 December 2026: <a href="https://www.the-aiff.com/" target="_blank" rel="noopener noreferrer" class="text-rose-400 hover:underline">indianfootballleague.in</a></li>
         <li>IANS – Gokulam Kerala return to winning ways against Chanmari FC The scoreline, scorers and points totals are from the league’s match report and IANS. The photo is illustrative, not an event photograph.: <a href="https://ianslive.in/ifl-202627-gokulam-kerala-return-to-winning-ways-with-hard-fought-win-over-chanmari-fc--20261215195115" target="_blank" rel="noopener noreferrer" class="text-rose-400 hover:underline">ianslive.in</a></li>
       </ul>
       <p class="text-xs text-neutral-400 italic mt-6 pt-4 border-t border-white/10">
