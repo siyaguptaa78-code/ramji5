@@ -22,6 +22,188 @@ export interface BlogPost {
 
 export const RAMJI5_BLOG_POSTS: BlogPost[] = [
   {
+    slug: 'jammu-kashmir-10-medals-khelo-india-youth-games-2026',
+    title: "Jammu and Kashmir Finish Khelo India Youth Games with 10 Medals",
+    shortTitle: "Jammu and Kashmir Finish Khelo India Youth Games...",
+    metaTitle: "Jammu and Kashmir Win 10 Medals at Khelo India Youth Games 2026",
+    metaDescription: "Jammu and Kashmir finished the Khelo India Youth Games 2026 with 10 medals, including golds for boxer Bareena and judoka Ridhum Sharma.",
+    category: "Sports Current Affairs",
+    readTime: '3 Min Read',
+    publishedDate: "23 December 2026",
+    isoDate: "2026-12-23T14:00:00+05:30",
+    author: "RAMJI247 Sports Editorial Desk",
+    heroImage: '/images/blog/ramji247online-com-2026-12-23-1.webp',
+    heroImageAlt: "Young Indian athletes celebrating medals after a multi-sport youth competition",
+    heroImageCaption: "Editorial illustration of young Indian athletes displaying medals after a multi-sport competition. It is not a photograph of the named athletes. event.",
+    heroImageWidth: 1200,
+    heroImageHeight: 900,
+    summary: "Jammu and Kashmir finished the Khelo India Youth Games 2026 with 10 medals, including golds for boxer Bareena and judoka Ridhum Sharma.",
+    tableOfContents: [
+      { id: "a-medal-haul-built-across-disciplines", label: "A medal haul built across disciplines" },
+      { id: "why-the-result-matters", label: "Why the result matters" },
+      { id: "the-wider-khelo-india-picture", label: "The wider Khelo India picture" },
+      { id: "key-takeaways", label: "Key Takeaways" },
+      { id: "sources", label: "Sources" }
+    ],
+    faqs: [],
+    contentHtml: `
+      <h2 id="a-medal-haul-built-across-disciplines">A medal haul built across disciplines</h2>
+      <p>Jammu and Kashmir ended its campaign at the eighth Khelo India Youth Games 2026 in Telangana with 10 medals. The tally included two gold, three silver and five bronze, placing the region 21st in the overall standings.</p>
+      <p>Boxer Bareena and judoka Ridhum Sharma delivered the gold-medal performances. Thang-Ta was the biggest contributor, accounting for five medals, while boxing, wrestling and fencing also added to the final count.</p>
+      <h2 id="why-the-result-matters">Why the result matters</h2>
+      <p>Youth competitions are important because they give athletes a national platform before they reach senior level.</p>
+      <p>A medal can bring recognition, but the bigger value is the experience of competing against athletes from different states and training systems.</p>
+      <p>For sports such as Thang-Ta, which do not always receive the same mainstream attention as cricket or football, a multi-medal contribution can also help introduce the discipline to a wider audience.</p>
+      <h2 id="the-wider-khelo-india-picture">The wider Khelo India picture</h2>
+      <p>Jammu and Kashmir’s 10-medal finish came in an event where Maharashtra topped the overall standings with 143 medals. The gap between state totals reflects the scale of the competition, but a regional result should also be viewed through the progress of individual athletes and less-publicised disciplines.</p>
+      <p>The next step is to turn youth-level success into sustained coaching, competition opportunities and pathways into senior national events.</p>
+      <h2 id="key-takeaways">Key Takeaways</h2>
+      <ul>
+        <li>Jammu and Kashmir finished with 10 medals: two gold, three silver and five bronze.</li>
+        <li>The contingent placed 21st in the overall standings.</li>
+        <li>Boxer Bareena and judoka Ridhum Sharma won gold.</li>
+        <li>Thang-Ta contributed five medals to the region’s tally.</li>
+      </ul>
+
+      <h2 id="sources">Sources</h2>
+      <ul>
+        <li>Akashvani News, 23 Dec 2026: <a href="https://newsonair.gov.in/jammu-and-kashmir-bags-10-medals-at-8th-khelo-india-youth-games-2026/" target="_blank" rel="noopener noreferrer" class="text-rose-400 hover:underline">newsonair.gov.in</a></li>
+      </ul>
+      <p class="text-xs text-neutral-400 italic mt-6 pt-4 border-t border-white/10">This article is an independent informational sports summary verified against the cited reporting. Please check official tournament boards for any subsequent schedule or squad updates.</p>
+    `
+  },
+  {
+    slug: 'shafali-verma-mandhana-india-south-africa-odi-sweep-2026',
+    title: "Shafali Verma’s 131 and Four Wickets Power India to a 3–0 ODI Sweep",
+    shortTitle: "Shafali Verma’s 131 and Four Wickets Power India to...",
+    metaTitle: "Shafali Verma 131, Mandhana 137: India Sweep South Africa 3–0",
+    metaDescription: "Shafali Verma scored 131 and took four wickets as India beat South Africa by 154 runs to complete a 3–0 women’s ODI series sweep in Bloemfontein.",
+    category: "Sports Current Affairs",
+    readTime: '3 Min Read',
+    publishedDate: "23 December 2026",
+    isoDate: "2026-12-23T09:00:00+05:30",
+    author: "RAMJI247 Sports Editorial Desk",
+    heroImage: '/images/blog/ramji247online-com-2026-12-23-2.webp',
+    heroImageAlt: "Two India women cricketers celebrating a batting partnership on a cricket ground",
+    heroImageCaption: "Editorial illustration of two India women cricketers celebrating a partnership. The artwork is illustrative, not a photograph from the South Africa series. event.",
+    heroImageWidth: 1200,
+    heroImageHeight: 900,
+    summary: "Shafali Verma scored 131 and took four wickets as India beat South Africa by 154 runs to complete a 3–0 women’s ODI series sweep in Bloemfontein.",
+    tableOfContents: [
+      { id: "a-huge-partnership-set-the-tone", label: "A huge partnership set the tone" },
+      { id: "shafali-made-the-day-even-bigger", label: "Shafali made the day even bigger" },
+      { id: "what-the-series-tells-us", label: "What the series tells us" },
+      { id: "key-takeaways", label: "Key Takeaways" },
+      { id: "sources", label: "Sources" }
+    ],
+    faqs: [],
+    contentHtml: `
+      <h2 id="a-huge-partnership-set-the-tone">A huge partnership set the tone</h2>
+      <p>India’s women completed a 3–0 ODI series sweep over South Africa with a commanding 154-run win in Bloemfontein. The final match belonged to the opening pair: Smriti Mandhana made 137 from 117 balls, while Shafali Verma struck 131 from 119.</p>
+      <p>Their 255-run partnership gave India the platform for 378/5, the team’s highest ODI total against South Africa. It was not just a big score; it was a statement about the depth and confidence of India’s batting.</p>
+      <h2 id="shafali-made-the-day-even-bigger">Shafali made the day even bigger</h2>
+      <p>Shafali’s contribution did not end with her century. She returned to take four wickets for 31 runs, helping India dismiss South Africa for 224 in 38.3 overs.</p>
+      <p>Mandhana’s 15th ODI century also brought her level with the women’s ODI record for most hundreds, previously held by Australia’s Meg Lanning. The result gave India a clean sweep and several individual milestones to take forward.</p>
+      <h2 id="what-the-series-tells-us">What the series tells us</h2>
+      <p>India’s top order showed how quickly a strong opening partnership can shape a 50-over match. The bowlers then backed the total with disciplined work, while Shafali’s all-round performance added another option to the team’s balance.</p>
+      <p>The next challenge is consistency. A 3–0 result is an excellent achievement, but the team will want to carry the same clarity into the upcoming T20 assignments and future international tours.</p>
+      <h2 id="key-takeaways">Key Takeaways</h2>
+      <ul>
+        <li>India beat South Africa by 154 runs in the third ODI at Bloemfontein.</li>
+        <li>Smriti Mandhana scored 137 and Shafali Verma made 131.</li>
+        <li>Their 255-run stand powered India to 378/5, a record ODI total against South Africa.</li>
+        <li>Shafali then took 4/31 as South Africa were bowled out for 224.</li>
+      </ul>
+
+      <h2 id="sources">Sources</h2>
+      <ul>
+        <li>DD India, 23 Dec 2026: <a href="https://ddindia.co.in/2026/12/shafalis-all-round-show-powers-india-to-154-run-win-seals-3-0-odi-series-sweep-against-south-africa/" target="_blank" rel="noopener noreferrer" class="text-rose-400 hover:underline">ddindia.co.in</a></li>
+        <li>BCCI match photo gallery: <a href="https://www.bcci.tv/matches/3c15bfc0-4428-44f2-a18b-dd8869142284/More/photos" target="_blank" rel="noopener noreferrer" class="text-rose-400 hover:underline">www.bcci.tv</a></li>
+      </ul>
+      <p class="text-xs text-neutral-400 italic mt-6 pt-4 border-t border-white/10">This article is an independent informational sports summary verified against the cited reporting. Please check official tournament boards for any subsequent schedule or squad updates.</p>
+    `
+  },
+  {
+    slug: 'australia-new-zealand-boxing-day-test-squad-update-2026',
+    title: "Boxing Day Test Team News: Australia Add Todd Murphy as Santner Returns for New Zealand",
+    shortTitle: "Boxing Day Test Team News: Australia Add Todd Murphy...",
+    metaTitle: "Boxing Day Test Team News: Australia Add Todd Murphy as Sant",
+    metaDescription: "Australia have added Todd Murphy to their squad for the Boxing Day Test, while New Zealand welcome Mitchell Santner back as both teams manage injury concer",
+    category: "Sports Current Affairs",
+    readTime: '3 Min Read',
+    publishedDate: "22 December 2026",
+    isoDate: "2026-12-22T14:00:00+05:30",
+    author: "RAMJI247 Sports Editorial Desk",
+    heroImage: '/images/blog/ramji247online-com-2026-12-22-3.webp',
+    heroImageAlt: "Test cricket players in white walking together on a green stadium field",
+    heroImageCaption: "Test cricket players in white walking together on a green stadium field; illustrative scene, not a photograph of either squad.",
+    heroImageWidth: 345,
+    heroImageHeight: 433,
+    summary: "Australia have added Todd Murphy to their squad for the Boxing Day Test, while New Zealand welcome Mitchell Santner back as both teams manage injury concer",
+    tableOfContents: [
+      { id: "match-story-overview", label: "Match & Story Overview" },
+      { id: "sources", label: "Sources" }
+    ],
+    faqs: [],
+    contentHtml: `
+      <h2 id="match-story-overview">Match &amp; Story Overview</h2>
+      <p>Australia have added spinner Todd Murphy to their squad for the Boxing Day Test against New Zealand at the Melbourne Cricket Ground. New Zealand, meanwhile, are set to welcome all-rounder Mitchell Santner back after his recovery from a hand fracture.</p>
+      <p>The changes come as both teams manage fitness concerns following the first two Tests. New Zealand lead the four-match series 1-0 after their dramatic win in Adelaide, putting extra pressure on Australia to respond in Melbourne.</p>
+      <p>Murphy&#x27;s inclusion follows an injury to Australian spinner Matt Kuhnemann. The selection gives Australia another specialist spin option as the team looks to adjust its attack. Sam Konstas has also been included as batting cover, while the final playing XI will depend on fitness assessments and conditions closer to the match.</p>
+      <p>Santner&#x27;s return adds balance to the New Zealand squad. He can contribute with left-arm spin and lower-order batting, giving the team flexibility depending on the surface. His availability does not automatically confirm selection, but it gives the team management another option.</p>
+      <p>Australia are monitoring several players, including captain Pat Cummins and other members of the pace group. New Zealand also have concerns around the availability of some fast bowlers. In a long Test series, managing recovery can be as important as choosing the strongest possible XI.</p>
+      <p>The MCG pitch is also under focus. Curator Matt Page has said the 2024 India-Australia Test pitch is a useful template, with good pace, bounce and seam movement. Melbourne weather will influence the final preparation.</p>
+      <p>The Boxing Day Test begins on December 26. With New Zealand holding the lead, the match carries added importance for Australia&#x27;s attempt to level the series.</p>
+
+      <h2 id="sources">Sources</h2>
+      <ul>
+        <li>IANS squad update: <a href="https://ianslive.in/index.php?param=news%2F-663821" target="_blank" rel="noopener noreferrer" class="text-rose-400 hover:underline">ianslive.in</a></li>
+        <li>The Guardian, 22 December 2026: <a href="https://www.theguardian.com/sport/2026/dec/22/australia-cricket-sam-konstas-boxing-day-test-squad-todd-murphy" target="_blank" rel="noopener noreferrer" class="text-rose-400 hover:underline">www.theguardian.com</a></li>
+        <li>cricket.com.au: <a href="https://www.cricket.com.au/news/4627251/matt-page-mcg-melbourne-cricket-ground-technology-pitch-boxing-day-test-new-zealand-third" target="_blank" rel="noopener noreferrer" class="text-rose-400 hover:underline">www.cricket.com.au</a></li>
+      </ul>
+      <p class="text-xs text-neutral-400 italic mt-6 pt-4 border-t border-white/10">This article is an independent informational sports summary verified against the cited reporting. Please check official tournament boards for any subsequent schedule or squad updates.</p>
+    `
+  },
+  {
+    slug: 'kriish-tyagi-bengaluru-open-2027-wildcard',
+    title: "Kriish Tyagi Gets Bengaluru Open Wildcard: A Home- Court Chance to Step Up",
+    shortTitle: "Kriish Tyagi Gets Bengaluru Open Wildcard: A Home-...",
+    metaTitle: "Kriish Tyagi Gets Bengaluru Open Wildcard: A Home-Court Chan",
+    metaDescription: "Karnataka's Kriish Tyagi has received a wildcard for the Bengaluru Open 2027 men's singles main draw, giving the local player a chance to compete at home.",
+    category: "Sports Current Affairs",
+    readTime: '3 Min Read',
+    publishedDate: "22 December 2026",
+    isoDate: "2026-12-22T09:00:00+05:30",
+    author: "RAMJI247 Sports Editorial Desk",
+    heroImage: '/images/blog/ramji247online-com-2026-12-22-4.webp',
+    heroImageAlt: "Young tennis player preparing a forehand shot on an outdoor hard court",
+    heroImageCaption: "Young tennis player preparing a forehand shot on an outdoor hard court; illustrative scene, not a photograph of Kriish Tyagi.",
+    heroImageWidth: 345,
+    heroImageHeight: 433,
+    summary: "Karnataka's Kriish Tyagi has received a wildcard for the Bengaluru Open 2027 men's singles main draw, giving the local player a chance to compete at home.",
+    tableOfContents: [
+      { id: "match-story-overview", label: "Match & Story Overview" },
+      { id: "sources", label: "Sources" }
+    ],
+    faqs: [],
+    contentHtml: `
+      <h2 id="match-story-overview">Match &amp; Story Overview</h2>
+      <p>Karnataka tennis player Kriish Tyagi has received the second of three wildcards for the men&#x27;s singles main draw at the Bengaluru Open 2027. The ATP Challenger 125 event is scheduled at the S.M. Krishna Tennis Stadium from January 4 to 9.</p>
+      <p>For a player from the host city, the opportunity brings a special advantage: the chance to compete in front of familiar supporters while facing an international field. It is also a chance to measure his progress against experienced professionals.</p>
+      <p>Tyagi made headlines at the Bengaluru Challenger earlier in the year after defeating Britain&#x27;s second seed Hamish Stewart in a three-set match and reaching the semifinals of the Karnataka Open ATP Challenger. He has also had international exposure through training and competition in the United States.</p>
+      <p>Wildcards allow tournament organisers to include players who may not have a direct ranking entry but deserve an opportunity. For young local players, they provide access to a higher-level draw and valuable match experience. The opportunity is not a guarantee of results; it is a chance to compete and learn.</p>
+      <p>Playing at home can be motivating, but it can also bring extra pressure. Players may feel they have to deliver something special in front of friends, family and local fans. The best approach is to focus on routines, the next point and staying composed when momentum changes.</p>
+      <p>Events such as the Bengaluru Open help connect Indian players with international competition without requiring every opportunity to come overseas. They also give young fans a chance to watch professional tennis close to home.</p>
+      <p>Tyagi&#x27;s wildcard is one story to follow when the tournament begins in January. His performance will be judged by the quality of his tennis, but the opportunity itself is an encouraging step.</p>
+
+      <h2 id="sources">Sources</h2>
+      <ul>
+        <li>IANS, 22 December 2026: <a href="https://ianslive.in/bengaluru-open-2027-local-talent-kriish-tyagi-receives-wildcard--20261222121910" target="_blank" rel="noopener noreferrer" class="text-rose-400 hover:underline">ianslive.in</a></li>
+      </ul>
+      <p class="text-xs text-neutral-400 italic mt-6 pt-4 border-t border-white/10">This article is an independent informational sports summary verified against the cited reporting. Please check official tournament boards for any subsequent schedule or squad updates.</p>
+    `
+  },
+  {
     slug: 'bcci-bank-cyberattack-392-crore-reversed-december-2026',
     title: "BCCI Confirms ₹3.92 Crore Reversal After Bank Cyberattack: What the Official Statement Says",
     shortTitle: "BCCI Confirms ₹3.92 Crore Reversal After Bank...",
