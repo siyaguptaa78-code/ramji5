@@ -22,6 +22,113 @@ export interface BlogPost {
 
 export const RAMJI5_BLOG_POSTS: BlogPost[] = [
   {
+    slug: 'laitonjam-lanchenba-khelo-india-youth-games-swimming',
+    title: "From Imphal’s Historic Pond to Khelo India Medals: Lanchenba’s Swimming Journey",
+    shortTitle: "From Imphal’s Historic Pond to Khelo India Medals:...",
+    metaTitle: "Laitonjam Lanchenba Wins Three Medals at Khelo India Youth Games 2026",
+    metaDescription: "Manipur swimmer Laitonjam Lanchenba won two silver and one bronze at Khelo India Youth Games 2026 after starting at Imphal’s Ningthem Pukhri.",
+    category: "Sports Current Affairs",
+    readTime: '3 Min Read',
+    publishedDate: "26 December 2026",
+    isoDate: "2026-12-26T14:00:00+05:30",
+    author: "RAMJI247 Sports Editorial Desk",
+    heroImage: '/images/blog/ramji247online-com-2026-12-26-1.webp',
+    heroImageAlt: "Illustrative young swimmer training in a competition pool",
+    heroImageCaption: "Editorial illustration of a young swimmer in training; not a documentary photograph of Lanchenba.",
+    heroImageWidth: 355,
+    heroImageHeight: 444,
+    summary: "Manipur swimmer Laitonjam Lanchenba won two silver and one bronze at Khelo India Youth Games 2026 after starting at Imphal’s Ningthem Pukhri.",
+    tableOfContents: [
+      { id: "story-visual", label: "Story visual" },
+      { id: "a-childhood-start-that-led-to-a-national", label: "A childhood start that led to a national stage" },
+      { id: "the-work-behind-the-medals", label: "The work behind the medals" },
+      { id: "a-wider-lesson-for-sports-development", label: "A wider lesson for sports development" },
+      { id: "key-takeaways", label: "Key Takeaways" },
+      { id: "sources", label: "Sources" }
+    ],
+    faqs: [],
+    contentHtml: `
+      <h2 id="story-visual">Story visual</h2>
+      <p>Editorial illustration of a young swimmer in training; not a documentary photograph of Lanchenba.</p>
+      <h2 id="a-childhood-start-that-led-to-a-national">A childhood start that led to a national stage</h2>
+      <p>Laitonjam Lanchenba’s swimming journey began in an unusual place: Ningthem Pukhri, a historic pond in Imphal. What started as childhood lessons in 2015 has grown into a competitive career, with the Manipur swimmer winning three medals at the Khelo India Youth Games 2026.</p>
+      <p>Lanchenba collected two silver medals and one bronze in Telangana. His results show how a local sporting environment, family support and sustained training can help a young athlete move towards national competition.</p>
+      <h2 id="the-work-behind-the-medals">The work behind the medals</h2>
+      <p>The swimmer has since moved to Bhubaneswar to train at the Inspire Institute of Sport. His routine includes pool sessions twice a day, alongside strength and conditioning work.</p>
+      <p>His family has played a central role in supporting the journey, managing travel, training and other costs.</p>
+      <p>Lanchenba’s father has spoken about making the athlete’s needs a priority, even when resources are limited.</p>
+      <h2 id="a-wider-lesson-for-sports-development">A wider lesson for sports development</h2>
+      <p>Lanchenba’s story also points to the need for better swimming infrastructure in the Northeast. Natural water bodies may introduce children to swimming, but competitive progress requires safe pools, trained coaches, equipment and regular meets.</p>
+      <p>The youngster hopes to reach major events such as the Asian Games and Olympics. For now, his focus remains on training and improving step by step. His journey offers an encouraging example for young swimmers from regions where access to facilities can be uneven.</p>
+      <h2 id="key-takeaways">Key Takeaways</h2>
+      <ul>
+        <li>Lanchenba won two silver medals and one bronze at Khelo India Youth Games 2026.</li>
+        <li>He began learning to swim at Ningthem Pukhri in Imphal as a young child.</li>
+        <li>He now trains at the Inspire Institute of Sport facility in Bhubaneswar.</li>
+      </ul>
+
+      <h2 id="sources">Sources</h2>
+      <ul>
+        <li>Use the original reporting below to verify facts and check for later updates before publishing.: <a href="https://ianslive.in/kiyg-2026-from-a-royal-pond-in-imphal-to-modern-pools-lanchenba-swims-his-course--20261226170324" target="_blank" rel="noopener noreferrer" class="text-rose-400 hover:underline">ianslive.in</a></li>
+        <li>IANS – Lanchenba’s journey and medal details: <a href="https://english.publictv.in/manipurs-lanchenba-wins-three-medals-at-khelo-india-youth-games-eyes-bigger-stage/" target="_blank" rel="noopener noreferrer" class="text-rose-400 hover:underline">english.publictv.in</a></li>
+      </ul>
+      <p class="text-xs text-neutral-400 italic mt-6 pt-4 border-t border-white/10">This article is an independent informational sports summary verified against the cited reporting. Please check official tournament boards for any subsequent schedule or squad updates.</p>
+    `
+  },
+  {
+    slug: 'p-karuna-kumari-pradhan-mantri-rashtriya-bal-puraskar-2026',
+    title: "P. Karuna Kumari Receives National Child Honour After India’s Blind Cricket World Cup Triumph",
+    shortTitle: "P. Karuna Kumari Receives National Child Honour...",
+    metaTitle: "P. Karuna Kumari Wins Pradhan Mantri Rashtriya Bal Puraskar 2026",
+    metaDescription: "P. Karuna Kumari, a member of India’s women’s blind cricket World Cup-winning team, received the Pradhan Mantri Rashtriya Bal Puraskar 2026.",
+    category: "Sports Current Affairs",
+    readTime: '3 Min Read',
+    publishedDate: "26 December 2026",
+    isoDate: "2026-12-26T09:00:00+05:30",
+    author: "RAMJI247 Sports Editorial Desk",
+    heroImage: '/images/blog/ramji247online-com-2026-12-26-2.webp',
+    heroImageAlt: "Illustrative scene of a visually impaired women cricketer batting with teammates nearby",
+    heroImageCaption: "Editorial illustration representing inclusive cricket; it is not a photograph of Karuna Kumari or the award ceremony.",
+    heroImageWidth: 355,
+    heroImageHeight: 444,
+    summary: "P. Karuna Kumari, a member of India’s women’s blind cricket World Cup-winning team, received the Pradhan Mantri Rashtriya Bal Puraskar 2026.",
+    tableOfContents: [
+      { id: "story-visual", label: "Story visual" },
+      { id: "a-national-honour-for-a-remarkable-journ", label: "A national honour for a remarkable journey" },
+      { id: "from-a-village-to-the-world-stage", label: "From a village to the world stage" },
+      { id: "why-this-recognition-matters", label: "Why this recognition matters" },
+      { id: "key-takeaways", label: "Key Takeaways" },
+      { id: "sources", label: "Sources" }
+    ],
+    faqs: [],
+    contentHtml: `
+      <h2 id="story-visual">Story visual</h2>
+      <p>Editorial illustration representing inclusive cricket; it is not a photograph of Karuna Kumari or the award ceremony.</p>
+      <h2 id="a-national-honour-for-a-remarkable-journ">A national honour for a remarkable journey</h2>
+      <p>P. Karuna Kumari has received the Pradhan Mantri Rashtriya Bal Puraskar 2026, bringing national attention to a young cricketer whose journey has already inspired many. President Droupadi Murmu presented the award at a ceremony in New Delhi on December 26.</p>
+      <p>Karuna, 16, represented India in the women’s blind cricket team that won the World Cup. She competes in the B1 category, for players who are totally blind, and comes from Vantlamamidi village in Andhra Pradesh’s Alluri Sitarama Raju district.</p>
+      <h2 id="from-a-village-to-the-world-stage">From a village to the world stage</h2>
+      <p>Her story is also about access to education, coaching and opportunity. Karuna studied at a residential school for visually challenged girls in Visakhapatnam and continued her education while developing as a cricketer.</p>
+      <p>Blind cricket uses a ball designed to make sound, helping players judge its movement. Skill, timing, communication and trust between teammates are central to the game. Karuna’s recognition highlights the talent and commitment within this growing sport.</p>
+      <h2 id="why-this-recognition-matters">Why this recognition matters</h2>
+      <p>The award is bigger than an individual milestone. It gives visibility to women athletes with disabilities and can encourage schools, sports bodies and local communities to invest in inclusive sporting pathways.</p>
+      <p>Karuna’s achievement is a reminder that talent can emerge from places with limited facilities when young athletes receive support and a fair chance. The next step is to ensure that recognition is matched by continued access to training, education and competition.</p>
+      <h2 id="key-takeaways">Key Takeaways</h2>
+      <ul>
+        <li>Karuna Kumari received the Pradhan Mantri Rashtriya Bal Puraskar 2026 in the sports category.</li>
+        <li>She was part of India’s World Cup-winning women’s blind cricket team.</li>
+        <li>She competes in the B1 category and comes from Vantlamamidi in Andhra Pradesh.</li>
+      </ul>
+
+      <h2 id="sources">Sources</h2>
+      <ul>
+        <li>Use the original reporting below to verify facts and check for later updates before publishing.: <a href="https://ianslive.in/blind-cricket-world-cup-winner-p-karuna-kumari-awarded-pradhan-mantri-rashtriya-bal-puraskar-2026--20261226174743" target="_blank" rel="noopener noreferrer" class="text-rose-400 hover:underline">ianslive.in</a></li>
+        <li>IANS – Karuna Kumari award report: <a href="https://www.pib.gov.in/PressReleasePage.aspx?PRID=2355442&amp;lang=2&amp;reg=48" target="_blank" rel="noopener noreferrer" class="text-rose-400 hover:underline">www.pib.gov.in</a></li>
+      </ul>
+      <p class="text-xs text-neutral-400 italic mt-6 pt-4 border-t border-white/10">This article is an independent informational sports summary verified against the cited reporting. Please check official tournament boards for any subsequent schedule or squad updates.</p>
+    `
+  },
+  {
     slug: 'jammu-kashmir-10-medals-khelo-india-youth-games-2026',
     title: "Jammu and Kashmir Finish Khelo India Youth Games with 10 Medals",
     shortTitle: "Jammu and Kashmir Finish Khelo India Youth Games...",
