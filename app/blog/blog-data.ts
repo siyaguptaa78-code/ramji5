@@ -22,6 +22,118 @@ export interface BlogPost {
 
 export const RAMJI5_BLOG_POSTS: BlogPost[] = [
   {
+    slug: 'throwball-international-cup-2026-india-beat-bangladesh-itanagar',
+    title: "India Start Throwball International Cup 2026 with Double Wins over Bangladesh",
+    shortTitle: "India Start Throwball International Cup 2026 with...",
+    metaTitle: "Throwball International Cup 2026: India Beat Bangladesh in Both Categories",
+    metaDescription: "India’s men and women beat Bangladesh in straight sets as the Throwball International Cup 2026 began in Itanagar with six nations participating.",
+    category: "Sports News",
+    readTime: '3 Min Read',
+    publishedDate: "27 December 2026",
+    isoDate: "2026-12-27T14:00:00+05:30",
+    author: "RAMJI247 Sports Editorial Desk",
+    heroImage: '/images/blog/ramji247online-com-2026-12-27-1.webp',
+    heroImageAlt: "Illustrative image of women playing an indoor net sport with a yellow ball",
+    heroImageCaption: "Editorial illustration of an indoor net sport; it is not a photograph of the Throwball International Cup matches.",
+    heroImageWidth: 383,
+    heroImageHeight: 383,
+    summary: "India’s men and women beat Bangladesh in straight sets as the Throwball International Cup 2026 began in Itanagar with six nations participating.",
+    tableOfContents: [
+      { id: "a-positive-opening-day-for-both-indian-t", label: "A positive opening day for both Indian teams" },
+      { id: "six-nations-bring-an-international-feel-", label: "Six nations bring an international feel to Itanagar" },
+      { id: "a-chance-to-bring-more-attention-to-the-", label: "A chance to bring more attention to the sport" },
+      { id: "the-focus-shifts-to-the-remaining-matche", label: "The focus shifts to the remaining matches" },
+      { id: "key-takeaways", label: "Key Takeaways" },
+      { id: "sources", label: "Sources" }
+    ],
+    faqs: [],
+    contentHtml: `
+      <h2 id="a-positive-opening-day-for-both-indian-t">A positive opening day for both Indian teams</h2>
+      <p>India made a confident start to the Throwball International Cup 2026 in Itanagar, with both the men’s and women’s teams recording straight-set victories over Bangladesh.</p>
+      <p>The men won 25–17 and 27–25, while the women secured a 25–15, 25–20 result. The close second set in the men’s match showed that the opening win still required composure under pressure.</p>
+      <h2 id="six-nations-bring-an-international-feel-">Six nations bring an international feel to Itanagar</h2>
+      <p>The three-day championship began at the Dorjee Khandu Badminton Academy in Chimpu, Itanagar. Teams from India, the United States, Bangladesh, Myanmar, Sri Lanka and Nepal are taking part.</p>
+      <p>The event is organised by the Arunachal Pradesh Throwball Association under the aegis of the Throwball Federation of India and the Throwball International Federation, with support from the state’s Department of Sports.</p>
+      <h2 id="a-chance-to-bring-more-attention-to-the-">A chance to bring more attention to the sport</h2>
+      <p>Throwball does not always receive the same national coverage as cricket, football or badminton, but an international event on home soil gives players a valuable stage. It also offers local spectators a chance to watch a sport that depends on timing, coordination and quick teamwork.</p>
+      <p>Hosting the competition in Arunachal Pradesh adds a regional sporting spotlight and gives participating teams a reason to build new connections through competition.</p>
+      <h2 id="the-focus-shifts-to-the-remaining-matche">The focus shifts to the remaining matches</h2>
+      <p>An opening win is a useful start, but the Indian teams will need to maintain their level across the rest of the tournament. The competition continues over three days, with several participating nations still to face.</p>
+      <p>For the organisers, the aim will be to deliver a smooth event and encourage more young players to take an interest in throwball. For India, the immediate target is to turn the strong start into a successful campaign.</p>
+      <h2 id="key-takeaways">Key Takeaways</h2>
+      <ul>
+        <li>The Throwball International Cup 2026 began on December 27 at the Dorjee Khandu Badminton Academy in Chimpu, Itanagar.</li>
+        <li>India’s men beat Bangladesh 25–17, 27–25.</li>
+        <li>India’s women defeated Bangladesh 25–15, 25–20.</li>
+        <li>Six countries are participating: India, USA, Bangladesh, Myanmar, Sri Lanka and Nepal.</li>
+      </ul>
+
+      <h2 id="sources">Sources</h2>
+      <ul>
+        <li>Akashvani News, 27 December 2026: <a href="https://newsonair.gov.in/throwball-international-cup-2026-begins-in-itanagar-india-defeat-bangladesh-in-mens-and-womens-categories/" target="_blank" rel="noopener noreferrer" class="text-rose-400 hover:underline">newsonair.gov.in</a></li>
+        <li>Throwball Federation of India: <a href="https://throwballindia.org/" target="_blank" rel="noopener noreferrer" class="text-rose-400 hover:underline">throwballindia.org</a></li>
+        <li>Arunachal Pradesh Sports Department Publishing and on-page SEO notes Keep the headline and SEO title aligned with the actual story. Add one or two relevant internal links to related sports coverage, use a descriptive image filename, and add Article structured data with the correct headline, author, image, datePublished and dateModified. Do not add unsupported statistics or keyword-stuff the text. Recheck live standings, schedules and team selections before publication.: <a href="https://sports.arunachal.gov.in/" target="_blank" rel="noopener noreferrer" class="text-rose-400 hover:underline">sports.arunachal.gov.in</a></li>
+      </ul>
+      <p class="text-xs text-neutral-400 italic mt-6 pt-4 border-t border-white/10">This article is an independent informational sports summary verified against the cited reporting. Please check official tournament boards for any subsequent schedule or squad updates.</p>
+    `
+  },
+  {
+    slug: 'gokulam-kerala-beat-sethu-fc-1-0-iwl-2026-27',
+    title: "Gokulam Kerala End Sethu FC’s Seven-Match Unbeaten Run with a Gritty 1–0 Win",
+    shortTitle: "Gokulam Kerala End Sethu FC’s Seven-Match Unbeaten...",
+    metaTitle: "Gokulam Kerala Beat Sethu FC 1–0 to End Seven- Match Unbeaten Run",
+    metaDescription: "Gokulam Kerala beat Sethu FC 1–0 in the IWL 2026– 27, ending their seven-match unbeaten run through Vanessa Chikupila’s 40th-minute penalty.",
+    category: "Sports News",
+    readTime: '3 Min Read',
+    publishedDate: "27 December 2026",
+    isoDate: "2026-12-27T09:00:00+05:30",
+    author: "RAMJI247 Sports Editorial Desk",
+    heroImage: '/images/blog/ramji247online-com-2026-12-27-2.webp',
+    heroImageAlt: "Illustrative image of two women's football players contesting possession during a match",
+    heroImageCaption: "Editorial women’s football illustration; it is not a photograph from the Gokulam Kerala–Sethu FC match.",
+    heroImageWidth: 382,
+    heroImageHeight: 383,
+    summary: "Gokulam Kerala beat Sethu FC 1–0 in the IWL 2026– 27, ending their seven-match unbeaten run through Vanessa Chikupila’s 40th-minute penalty.",
+    tableOfContents: [
+      { id: "one-penalty-made-the-difference", label: "One penalty made the difference" },
+      { id: "sethu-s-unbeaten-run-comes-to-an-end", label: "Sethu’s unbeaten run comes to an end" },
+      { id: "a-lift-in-the-league-table", label: "A lift in the league table" },
+      { id: "what-comes-next", label: "What comes next" },
+      { id: "key-takeaways", label: "Key Takeaways" },
+      { id: "sources", label: "Sources" }
+    ],
+    faqs: [],
+    contentHtml: `
+      <h2 id="one-penalty-made-the-difference">One penalty made the difference</h2>
+      <p>Gokulam Kerala FC produced an important result in the Indian Women’s League 2026–27, beating Sethu FC 1–0 at the JRD Tata Sports Complex in Jamshedpur on December 26.</p>
+      <p>The decisive moment arrived in the 40th minute when Vanessa Chikupila converted a penalty. The goal settled a close contest between two sides who had created opportunities but struggled to find a breakthrough from open play.</p>
+      <h2 id="sethu-s-unbeaten-run-comes-to-an-end">Sethu’s unbeaten run comes to an end</h2>
+      <p>The result ended Sethu FC’s seven-match unbeaten streak. They pushed for an equaliser after the break, but Gokulam’s defence stayed organised and protected the narrow lead.</p>
+      <p>Goalkeeper Sowmiya also played an important role, denying Juanita Aguadze during the second half. Sethu later came close again, but could not turn their pressure into a goal.</p>
+      <h2 id="a-lift-in-the-league-table">A lift in the league table</h2>
+      <p>The win moved Gokulam Kerala to fourth place with 14 points from eight matches, according to the match report. Sethu and Nita FA were on 17 points, while East Bengal remained at the top with 22.</p>
+      <p>For Gokulam, the victory was a useful response after a previous defeat to East Bengal. It also kept the team in the conversation as the league table begins to take shape.</p>
+      <h2 id="what-comes-next">What comes next</h2>
+      <p>Gokulam’s next listed fixture was against BBFS Garhwal United on December 29. The team will want to carry the defensive discipline from this win into that match.</p>
+      <p>With the league still developing, every point matters. A narrow victory over an unbeaten opponent can provide confidence, but consistency across the next run of fixtures will decide how far Gokulam can climb.</p>
+      <h2 id="key-takeaways">Key Takeaways</h2>
+      <ul>
+        <li>Gokulam Kerala won 1–0 against Sethu FC on December 26 in Jamshedpur.</li>
+        <li>Vanessa Chikupila scored the only goal from the penalty spot in the 40th minute.</li>
+        <li>The result ended Sethu FC’s seven-match unbeaten run.</li>
+        <li>Gokulam moved to fourth place with 14 points from eight matches.</li>
+      </ul>
+
+      <h2 id="sources">Sources</h2>
+      <ul>
+        <li>IANS match report, 26 December 2026: <a href="https://ianslive.in/iwl-2026-27-gokulam-kerala-end-sethu-fcs-unbeaten-run-with-1-0-victory--20261226212540" target="_blank" rel="noopener noreferrer" class="text-rose-400 hover:underline">ianslive.in</a></li>
+        <li>Indian Women’s League official highlights: <a href="https://www.youtube.com/watch?v=kdCG-ClX4LQ" target="_blank" rel="noopener noreferrer" class="text-rose-400 hover:underline">www.youtube.com</a></li>
+        <li>The Avenue Mail match report Publishing and on-page SEO notes Keep the headline and SEO title aligned with the actual story. Add one or two relevant internal links to related sports coverage, use a descriptive image filename, and add Article structured data with the correct headline, author, image, datePublished and dateModified. Do not add unsupported statistics or keyword-stuff the text. Recheck live standings, schedules and team selections before publication.: <a href="https://avenuemail.in/jamshedpur-iwl-gokulam-kerala-fc-end-sethu-fcs-unbeaten-run-with-1-0-victory/" target="_blank" rel="noopener noreferrer" class="text-rose-400 hover:underline">avenuemail.in</a></li>
+      </ul>
+      <p class="text-xs text-neutral-400 italic mt-6 pt-4 border-t border-white/10">This article is an independent informational sports summary verified against the cited reporting. Please check official tournament boards for any subsequent schedule or squad updates.</p>
+    `
+  },
+  {
     slug: 'laitonjam-lanchenba-khelo-india-youth-games-swimming',
     title: "From Imphal’s Historic Pond to Khelo India Medals: Lanchenba’s Swimming Journey",
     shortTitle: "From Imphal’s Historic Pond to Khelo India Medals:...",
