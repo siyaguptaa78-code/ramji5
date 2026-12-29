@@ -22,6 +22,121 @@ export interface BlogPost {
 
 export const RAMJI5_BLOG_POSTS: BlogPost[] = [
   {
+    slug: 'manchester-united-beat-nottingham-forest-2-0-december-2026',
+    title: "Manchester United Climb Out of the Relegation Zone After 2–0 Win Over Nottingham Forest",
+    shortTitle: "Manchester United Climb Out of the Relegation Zone...",
+    metaTitle: "Manchester United Beat Nottingham Forest 2–0 to Leave Relegation Zone",
+    metaDescription: "Manchester United beat Nottingham Forest 2–0 at Old Trafford on December 27, with goals from Youri Tielemans and Marcus Rashford lifting the club to 17th.",
+    category: "Sports News",
+    readTime: '3 Min Read',
+    publishedDate: "28 December 2026",
+    isoDate: "2026-12-28T14:00:00+05:30",
+    author: "RAMJI247 Sports Editorial Desk",
+    heroImage: '/images/blog/ramji247online-com-2026-12-28-1.webp',
+    heroImageAlt: "Football players celebrating a goal together in a packed stadium",
+    heroImageCaption: "Generic AI-generated football celebration illustration; not a photograph of Manchester United or the match.",
+    heroImageWidth: 385,
+    heroImageHeight: 385,
+    summary: "Manchester United beat Nottingham Forest 2–0 at Old Trafford on December 27, with goals from Youri Tielemans and Marcus Rashford lifting the club to 17th.",
+    tableOfContents: [
+      { id: "a-much-needed-result-at-old-trafford", label: "A much-needed result at Old Trafford" },
+      { id: "two-goals-changed-the-match-quickly", label: "Two goals changed the match quickly" },
+      { id: "why-the-win-matters-beyond-one-afternoon", label: "Why the win matters beyond one afternoon" },
+      { id: "forest-must-respond", label: "Forest must respond" },
+      { id: "key-takeaways", label: "Key Takeaways" },
+      { id: "sources", label: "Sources" }
+    ],
+    faqs: [],
+    contentHtml: `
+      <h2 id="a-much-needed-result-at-old-trafford">A much-needed result at Old Trafford</h2>
+      <p>Manchester United ended 2026 with a valuable 2–0 Premier League win over Nottingham Forest. The result was important not only for the points but also for the league table: United moved out of the relegation zone and climbed to 17th.</p>
+      <p>The club had been bottom of the table on Christmas Day for the first time in 90 years, so the pressure around the fixture was considerable.</p>
+      <h2 id="two-goals-changed-the-match-quickly">Two goals changed the match quickly</h2>
+      <p>The first half ended without a goal, but United made the breakthrough soon after the restart. Youri Tielemans scored in the 47th minute, and Marcus Rashford added a second four minutes later.</p>
+      <p>The quick double gave United control of the match and forced Forest to chase the game. United defended the advantage and secured their first league clean sheet of the campaign.</p>
+      <h2 id="why-the-win-matters-beyond-one-afternoon">Why the win matters beyond one afternoon</h2>
+      <p>Teams near the bottom of the table often need a result that changes the mood as much as the standings.</p>
+      <p>United’s victory offered both, but the club still has work to do to move clear of danger.</p>
+      <p>A single clean sheet is encouraging, but the team will need to defend well and take chances across several matches to make the improvement last.</p>
+      <h2 id="forest-must-respond">Forest must respond</h2>
+      <p>Nottingham Forest will look back at the period immediately after half-time, when two goals changed the contest.</p>
+      <p>Their response in the coming fixtures will be important as the Premier League schedule continues through the busy winter period.</p>
+      <p>For United, the win provides a platform. The players and supporters will hope it marks the beginning of a steadier run.</p>
+      <h2 id="key-takeaways">Key Takeaways</h2>
+      <ul>
+        <li>Manchester United beat Nottingham Forest 2–0 at Old Trafford on December 27.</li>
+        <li>Youri Tielemans and Marcus Rashford scored quick goals early in the second half.</li>
+        <li>The win moved United up to 17th and out of the relegation zone.</li>
+        <li>United recorded their first clean sheet of the Premier League campaign.</li>
+      </ul>
+
+      <h2 id="sources">Sources</h2>
+      <ul>
+        <li>Premier League official match report: <a href="https://www.premierleague.com/en/news/4808224/report-manchester-united-2-nottingham-forest-0" target="_blank" rel="noopener noreferrer" class="text-rose-400 hover:underline">www.premierleague.com</a></li>
+        <li>Premier League match centre: <a href="https://www.premierleague.com/en/match/2645362/overview" target="_blank" rel="noopener noreferrer" class="text-rose-400 hover:underline">www.premierleague.com</a></li>
+        <li>Manchester United official report: <a href="https://www.manutd.com/en/matches/mens-team/manchester-united-v-nottingham-forest-premier-league-20261227" target="_blank" rel="noopener noreferrer" class="text-rose-400 hover:underline">www.manutd.com</a></li>
+      </ul>
+      <p class="text-xs text-neutral-400 italic mt-6 pt-4 border-t border-white/10">This article is an independent informational sports summary verified against the cited reporting. Please check official tournament boards for any subsequent schedule or squad updates.</p>
+    `
+  },
+  {
+    slug: 'sydney-thunder-beat-melbourne-renegades-35-runs-bbl-2026',
+    title: "Sydney Thunder End Their BBL Night with a 35-Run Win as Chris Green and Daniel Sams Deliver",
+    shortTitle: "Sydney Thunder End Their BBL Night with a 35-Run Win...",
+    metaTitle: "Sydney Thunder Beat Melbourne Renegades by 35 Runs in BBL 2026–27",
+    metaDescription: "Sydney Thunder defeated Melbourne Renegades by 35 runs in the Big Bash League after posting 176/7, with Chris Green and Daniel Sams starring with bat and ball.",
+    category: "Sports News",
+    readTime: '3 Min Read',
+    publishedDate: "28 December 2026",
+    isoDate: "2026-12-28T09:00:00+05:30",
+    author: "RAMJI247 Sports Editorial Desk",
+    heroImage: '/images/blog/ramji247online-com-2026-12-28-2.webp',
+    heroImageAlt: "Night-time T20 cricket match under stadium floodlights",
+    heroImageCaption: "Generic AI-generated T20 cricket illustration; not a photograph from the Sydney Thunder match.",
+    heroImageWidth: 385,
+    heroImageHeight: 385,
+    summary: "Sydney Thunder defeated Melbourne Renegades by 35 runs in the Big Bash League after posting 176/7, with Chris Green and Daniel Sams starring with bat and ball.",
+    tableOfContents: [
+      { id: "thunder-find-a-way-to-defend-176", label: "Thunder find a way to defend 176" },
+      { id: "warner-and-green-shape-the-innings", label: "Warner and Green shape the innings" },
+      { id: "green-and-sams-take-charge-with-the-ball", label: "Green and Sams take charge with the ball" },
+      { id: "a-useful-boost-in-a-long-tournament", label: "A useful boost in a long tournament" },
+      { id: "key-takeaways", label: "Key Takeaways" },
+      { id: "sources", label: "Sources" }
+    ],
+    faqs: [],
+    contentHtml: `
+      <h2 id="thunder-find-a-way-to-defend-176">Thunder find a way to defend 176</h2>
+      <p>Sydney Thunder produced a strong all-round performance to beat Melbourne Renegades by 35 runs in the Big Bash League. After posting 176/7, Thunder bowled the Renegades out for 141 and secured an important win in the early part of the season.</p>
+      <p>The score was competitive rather than overwhelming, which made the bowling effort especially important.</p>
+      <p>Thunder needed control through the middle overs and wickets at the right moments.</p>
+      <h2 id="warner-and-green-shape-the-innings">Warner and Green shape the innings</h2>
+      <p>David Warner top-scored with 40 from 25 balls, giving Thunder a useful platform. Chris Green contributed 26, while Daniel Sams added an unbeaten 20 to help the side reach 176.</p>
+      <p>The innings gained momentum late, with Green and Sams attacking during the final overs.</p>
+      <h2 id="green-and-sams-take-charge-with-the-ball">Green and Sams take charge with the ball</h2>
+      <p>Green delivered a decisive spell, taking three wickets for 14 runs. Sams also picked up three wickets, leaving the Renegades unable to keep pace with the required rate.</p>
+      <p>Melbourne were restricted to 141, giving Thunder a comfortable margin in the end.</p>
+      <h2 id="a-useful-boost-in-a-long-tournament">A useful boost in a long tournament</h2>
+      <p>A single win does not settle a BBL campaign, but it can provide momentum and improve a team’s position in a tight table. Thunder will want to carry the same discipline into their next fixtures.</p>
+      <p>For the Renegades, the focus will be on improving their response with the bat and avoiding a collapse after losing early wickets.</p>
+      <h2 id="key-takeaways">Key Takeaways</h2>
+      <ul>
+        <li>Sydney Thunder beat Melbourne Renegades by 35 runs in the BBL on December 27.</li>
+        <li>Thunder made 176/7, with David Warner scoring 40 and Chris Green adding 26.</li>
+        <li>Green took three wickets for 14 runs, while Daniel Sams also claimed three wickets.</li>
+        <li>Melbourne Renegades were dismissed for 141 in reply.</li>
+      </ul>
+
+      <h2 id="sources">Sources</h2>
+      <ul>
+        <li>BBL match report: <a href="https://www.ipl.com/cricket/news/sydney-thunder-beat-melbourne-renegades-by-35-runs-as-chris-green-stars/" target="_blank" rel="noopener noreferrer" class="text-rose-400 hover:underline">www.ipl.com</a></li>
+        <li>BBL standings report: <a href="https://www.ipl.com/cricket/news/bbl-2026-27-points-table-sydney-thunder-move-to-fifth-after-35-run-win-over-renegades/" target="_blank" rel="noopener noreferrer" class="text-rose-400 hover:underline">www.ipl.com</a></li>
+        <li>MyKhel sports bulletin: <a href="https://www.mykhel.com/news/sports-bulletin-dec-28-india-complete-sri-lanka-sweep-man-united-beat-forest-joao-pedro-hits-chelsea-463229.html" target="_blank" rel="noopener noreferrer" class="text-rose-400 hover:underline">www.mykhel.com</a></li>
+      </ul>
+      <p class="text-xs text-neutral-400 italic mt-6 pt-4 border-t border-white/10">This article is an independent informational sports summary verified against the cited reporting. Please check official tournament boards for any subsequent schedule or squad updates.</p>
+    `
+  },
+  {
     slug: 'throwball-international-cup-2026-india-beat-bangladesh-itanagar',
     title: "India Start Throwball International Cup 2026 with Double Wins over Bangladesh",
     shortTitle: "India Start Throwball International Cup 2026 with...",
