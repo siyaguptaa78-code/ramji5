@@ -22,6 +22,106 @@ export interface BlogPost {
 
 export const RAMJI5_BLOG_POSTS: BlogPost[] = [
   {
+    slug: 'india-oci-pio-football-eligibility-rule-2026',
+    title: "India Keeps OCI and PIO Football Eligibility Rules Unchanged After AIFF Proposal",
+    shortTitle: "India Keeps OCI and PIO Football Eligibility Rules...",
+    metaTitle: "OCI PIO Football Eligibility: India Keeps Citizens-Only Rule",
+    metaDescription: "India’s Sports Ministry has rejected a special OCI and PIO exemption for the national football team, retaining the existing Indian citizenship requirement.",
+    category: "Sports News",
+    readTime: '3 Min Read',
+    publishedDate: "29 December 2026",
+    isoDate: "2026-12-29T14:00:00+05:30",
+    author: "RAMJI247 Sports Editorial Desk",
+    heroImage: '/images/blog/ramji247online-com-2026-12-29-1.webp',
+    heroImageAlt: "Editorial illustration of a football stadium and national team players standing before an international match",
+    heroImageCaption: "AI-generated editorial illustration; it does not depict the Indian national team or an official government announcement.",
+    heroImageWidth: 395,
+    heroImageHeight: 395,
+    summary: "India’s Sports Ministry has rejected a special OCI and PIO exemption for the national football team, retaining the existing Indian citizenship requirement.",
+    tableOfContents: [
+      { id: "government-keeps-the-current-eligibility", label: "Government keeps the current eligibility rule" },
+      { id: "why-the-proposal-was-discussed", label: "Why the proposal was discussed" },
+      { id: "the-citizenship-distinction", label: "The citizenship distinction" },
+      { id: "what-it-means-for-indian-football", label: "What it means for Indian football" },
+      { id: "key-takeaways", label: "Key Takeaways" },
+      { id: "sources", label: "Sources" }
+    ],
+    faqs: [],
+    contentHtml: `
+      <h2 id="government-keeps-the-current-eligibility">Government keeps the current eligibility rule</h2>
+      <p>India’s Sports Ministry has ruled out a special exemption that would allow Overseas Citizens of India and Persons of Indian Origin cardholders to represent the national football team. The decision followed a request from the All India Football Federation to consider a special sports-passport route.</p>
+      <h2 id="why-the-proposal-was-discussed">Why the proposal was discussed</h2>
+      <p>The AIFF had argued that access to eligible overseas-origin players could help expand India’s talent pool. The idea attracted attention because several players with Indian family backgrounds compete abroad and could potentially strengthen domestic football.</p>
+      <h2 id="the-citizenship-distinction">The citizenship distinction</h2>
+      <p>OCI status is not the same as Indian citizenship. The government’s position is that players representing India in international sport must meet the existing citizenship requirement. The proposal was reviewed with the Home and External Affairs ministries, but no special exemption was approved.</p>
+      <h2 id="what-it-means-for-indian-football">What it means for Indian football</h2>
+      <p>The decision keeps the current eligibility framework in place and leaves the AIFF to focus on developing and recruiting players who meet the existing rules. Any future change would require a formal policy decision rather than informal assumptions about eligibility.</p>
+      <h2 id="key-takeaways">Key Takeaways</h2>
+      <ul>
+        <li>The Sports Ministry rejected a proposed special exemption for OCI and PIO cardholders to play for India.</li>
+        <li>The decision followed consultations with the Home and External Affairs ministries.</li>
+        <li>OCI status does not confer Indian citizenship; the existing citizenship requirement remains in place.</li>
+      </ul>
+
+      <h2 id="sources">Sources</h2>
+      <ul>
+        <li>The Telegraph India / PTI – ministry decision: <a href="https://www.telegraphindia.com/sports/football/setback-for-indian-footballs-overseas-recruitment-hopes-ministry-rules-out-sports-passport-for-oci-pio-cardholders/cid/2196612" target="_blank" rel="noopener noreferrer" class="text-rose-400 hover:underline">www.telegraphindia.com</a></li>
+        <li>Times of India – policy explanation: <a href="https://timesofindia.indiatimes.com/sports/more-sports/others/government-retains-indian-citizens-only-policy-aiffs-push-for-oci-pio-footballers-hits-roadblock/articleshow/137134154.cms" target="_blank" rel="noopener noreferrer" class="text-rose-400 hover:underline">timesofindia.indiatimes.com</a></li>
+      </ul>
+      <p class="text-xs text-neutral-400 italic mt-6 pt-4 border-t border-white/10">This article is an independent informational sports summary verified against the cited reporting. Please check official tournament boards for any subsequent schedule or squad updates.</p>
+    `
+  },
+  {
+    slug: 'petr-kratky-mohun-bagan-head-coach-isl-2026',
+    title: "Mohun Bagan Bring Back Petr Kratky to Revive Their ISL Title Push",
+    shortTitle: "Mohun Bagan Bring Back Petr Kratky to Revive Their...",
+    metaTitle: "Petr Kratky Appointed Mohun Bagan Head Coach for ISL 2026-27",
+    metaDescription: "Mohun Bagan appointed former Mumbai City FC coach Petr Kratky after parting ways with Panagiotis Dilmperis following four winless ISL matches.",
+    category: "Sports News",
+    readTime: '3 Min Read',
+    publishedDate: "29 December 2026",
+    isoDate: "2026-12-29T09:00:00+05:30",
+    author: "RAMJI247 Sports Editorial Desk",
+    heroImage: '/images/blog/ramji247online-com-2026-12-29-2.webp',
+    heroImageAlt: "Editorial illustration of a football coach directing players from the touchline in a packed stadium",
+    heroImageCaption: "AI-generated editorial illustration; it does not depict Petr Kratky or an actual Mohun Bagan match.",
+    heroImageWidth: 392,
+    heroImageHeight: 394,
+    summary: "Mohun Bagan appointed former Mumbai City FC coach Petr Kratky after parting ways with Panagiotis Dilmperis following four winless ISL matches.",
+    tableOfContents: [
+      { id: "a-change-in-the-dugout", label: "A change in the dugout" },
+      { id: "a-familiar-face-in-indian-football", label: "A familiar face in Indian football" },
+      { id: "why-the-appointment-could-matter", label: "Why the appointment could matter" },
+      { id: "the-task-ahead", label: "The task ahead" },
+      { id: "key-takeaways", label: "Key Takeaways" },
+      { id: "sources", label: "Sources" }
+    ],
+    faqs: [],
+    contentHtml: `
+      <h2 id="a-change-in-the-dugout">A change in the dugout</h2>
+      <p>Mohun Bagan Super Giant have appointed Petr Kratky as their new head coach after parting ways with Panagiotis Dilmperis. The Kolkata club made the change following a run of four matches without a win in the Indian Super League.</p>
+      <h2 id="a-familiar-face-in-indian-football">A familiar face in Indian football</h2>
+      <p>Kratky previously coached Mumbai City FC and guided the club to the 2023–24 ISL Cup. His earlier experience in India means he already understands the league, its demands and several players he may now work with at Mohun Bagan.</p>
+      <h2 id="why-the-appointment-could-matter">Why the appointment could matter</h2>
+      <p>The club has a squad with established Indian and overseas talent, and Kratky’s challenge will be to quickly rebuild cohesion and confidence. He has limited time before the team returns to competitive action, so preparation and clarity of roles will be important.</p>
+      <h2 id="the-task-ahead">The task ahead</h2>
+      <p>A coaching appointment alone does not guarantee a turnaround. Mohun Bagan will need consistent performances, better results and a clear tactical identity if they want to strengthen their title challenge during the remainder of the season.</p>
+      <h2 id="key-takeaways">Key Takeaways</h2>
+      <ul>
+        <li>Mohun Bagan appointed Petr Kratky as head coach for the remainder of the season.</li>
+        <li>He replaces Panagiotis Dilmperis after the club went four matches without a win.</li>
+        <li>Kratky guided Mumbai City FC to the 2023–24 ISL Cup and has previously worked with several players in the current Bagan squad.</li>
+      </ul>
+
+      <h2 id="sources">Sources</h2>
+      <ul>
+        <li>Melbourne City FC – official confirmation of Kratky’s departure to Mohun Bagan: <a href="https://melbournecityfc.com.au/news/20261229-kratky-departs/" target="_blank" rel="noopener noreferrer" class="text-rose-400 hover:underline">melbournecityfc.com.au</a></li>
+        <li>India Today – appointment and context: <a href="https://www.indiatoday.in/sports/football/story/mohun-bagan-sack-panagiotis-dilmperis-appoint-petr-kratky-isl-3070568-2026-12-29" target="_blank" rel="noopener noreferrer" class="text-rose-400 hover:underline">www.indiatoday.in</a></li>
+      </ul>
+      <p class="text-xs text-neutral-400 italic mt-6 pt-4 border-t border-white/10">This article is an independent informational sports summary verified against the cited reporting. Please check official tournament boards for any subsequent schedule or squad updates.</p>
+    `
+  },
+  {
     slug: 'manchester-united-beat-nottingham-forest-2-0-december-2026',
     title: "Manchester United Climb Out of the Relegation Zone After 2–0 Win Over Nottingham Forest",
     shortTitle: "Manchester United Climb Out of the Relegation Zone...",
