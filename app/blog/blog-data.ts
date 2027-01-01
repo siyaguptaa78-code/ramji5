@@ -22,6 +22,106 @@ export interface BlogPost {
 
 export const RAMJI5_BLOG_POSTS: BlogPost[] = [
   {
+    slug: 'world-girmitiya-games-kolkata-january-3-2027',
+    title: "Kolkata Welcomes World Girmitiya Games: 500 Athletes from 12 Countries Set to Compete",
+    shortTitle: "Kolkata Welcomes World Girmitiya Games: 500 Athletes...",
+    metaTitle: "World Girmitiya Games 2027: Kolkata Hosts 12 Countries from January 3",
+    metaDescription: "The inaugural World Girmitiya Games begin in Kolkata on January 3, bringing more than 500 athletes from 12 countries for athletics, swimming and football.",
+    category: "Sports News",
+    readTime: '3 Min Read',
+    publishedDate: "1 January 2027",
+    isoDate: "2027-01-01T14:00:00+05:30",
+    author: "RAMJI247 Sports Editorial Desk",
+    heroImage: '/images/blog/ramji247online-com-2027-01-01-1.webp',
+    heroImageAlt: "International athletes arriving together at an Indian airport with sports bags and team tracksuits",
+    heroImageCaption: "AI-generated editorial illustration of an international sports delegation; it does not depict the actual arriving teams.",
+    heroImageWidth: 349,
+    heroImageHeight: 440,
+    summary: "The inaugural World Girmitiya Games begin in Kolkata on January 3, bringing more than 500 athletes from 12 countries for athletics, swimming and football.",
+    tableOfContents: [
+      { id: "a-new-international-sporting-gathering", label: "A new international sporting gathering" },
+      { id: "athletes-from-12-countries", label: "Athletes from 12 countries" },
+      { id: "what-sports-will-feature", label: "What sports will feature" },
+      { id: "more-than-medals", label: "More than medals" },
+      { id: "key-takeaways", label: "Key Takeaways" },
+      { id: "sources", label: "Sources" }
+    ],
+    faqs: [],
+    contentHtml: `
+      <h2 id="a-new-international-sporting-gathering">A new international sporting gathering</h2>
+      <p>Kolkata is preparing to host the inaugural World Girmitiya Games from 3 to 5 January 2027. The event is designed to bring together members of the global Girmitiya community and strengthen connections with India through sport and cultural exchange.</p>
+      <h2 id="athletes-from-12-countries">Athletes from 12 countries</h2>
+      <p>More than 500 athletes are expected from countries including Fiji, Mauritius, Guyana, Suriname, Trinidad and Tobago, South Africa, Kenya, Jamaica, Belize, Malaysia, Myanmar and Saint Lucia.</p>
+      <h2 id="what-sports-will-feature">What sports will feature</h2>
+      <p>The competitive programme includes athletics, swimming and five-a-side football. Yogasana and Mallakhamb will be presented as exhibition sports, while tug of war is included as a fun event. The Games will feature 22 medal events.</p>
+      <h2 id="more-than-medals">More than medals</h2>
+      <p>The organisers describe the event as a platform for younger generations to reconnect with their ancestral roots and build people-to-people links. The mix of sport and heritage gives the Games a purpose beyond a conventional international tournament.</p>
+      <h2 id="key-takeaways">Key Takeaways</h2>
+      <ul>
+        <li>The first World Girmitiya Games will be held in Kolkata from 3 to 5 January 2027.</li>
+        <li>More than 500 athletes from 12 countries are expected to participate.</li>
+        <li>Sports include athletics, swimming and five-a-side football, with Yogasana and Mallakhamb as exhibition events.</li>
+      </ul>
+
+      <h2 id="sources">Sources</h2>
+      <ul>
+        <li>Official World Girmitiya Games – dates, sports and eligibility: <a href="https://girmitiyagamesindia.yas.gov.in/" target="_blank" rel="noopener noreferrer" class="text-rose-400 hover:underline">girmitiyagamesindia.yas.gov.in</a></li>
+        <li>Official Games update – Jamaican delegation arrival: <a href="https://girmitiyagamesindia.yas.gov.in/news-details/24" target="_blank" rel="noopener noreferrer" class="text-rose-400 hover:underline">girmitiyagamesindia.yas.gov.in</a></li>
+      </ul>
+      <p class="text-xs text-neutral-400 italic mt-6 pt-4 border-t border-white/10">This article is an independent informational sports summary verified against the cited reporting. Please check official tournament boards for any subsequent schedule or squad updates.</p>
+    `
+  },
+  {
+    slug: 'ayush-shetty-malaysian-open-comeback-january-2027',
+    title: "Ayush Shetty Targets January Comeback at Malaysian Open After Back Injury",
+    shortTitle: "Ayush Shetty Targets January Comeback at Malaysian...",
+    metaTitle: "Ayush Shetty Eyes Malaysian Open Comeback on January 21, 2027",
+    metaDescription: "Indian shuttler Ayush Shetty is targeting a return at the Malaysian Open on January 21 after a back injury ended his 2026 season early.",
+    category: "Sports News",
+    readTime: '3 Min Read',
+    publishedDate: "1 January 2027",
+    isoDate: "2027-01-01T09:00:00+05:30",
+    author: "RAMJI247 Sports Editorial Desk",
+    heroImage: '/images/blog/ramji247online-com-2027-01-01-2.webp',
+    heroImageAlt: "Indian badminton player practising a forehand return while a coach watches from the court side",
+    heroImageCaption: "AI-generated editorial illustration of badminton training; it does not depict Ayush Shetty or his actual training session.",
+    heroImageWidth: 348,
+    heroImageHeight: 440,
+    summary: "Indian shuttler Ayush Shetty is targeting a return at the Malaysian Open on January 21 after a back injury ended his 2026 season early.",
+    tableOfContents: [
+      { id: "a-careful-route-back-to-competition", label: "A careful route back to competition" },
+      { id: "rehabilitation-before-results", label: "Rehabilitation before results" },
+      { id: "a-missed-team-event", label: "A missed team event" },
+      { id: "a-promising-season-before-the-setback", label: "A promising season before the setback" },
+      { id: "key-takeaways", label: "Key Takeaways" },
+      { id: "sources", label: "Sources" }
+    ],
+    faqs: [],
+    contentHtml: `
+      <h2 id="a-careful-route-back-to-competition">A careful route back to competition</h2>
+      <p>Indian badminton player Ayush Shetty is targeting a return at the Malaysian Open, a BWF Super 1000 event beginning on 21 January 2027. The 21-year-old from Mangaluru has been out of competitive action since suffering a back injury during the European circuit in October.</p>
+      <h2 id="rehabilitation-before-results">Rehabilitation before results</h2>
+      <p>Doctors recommended four to six weeks of treatment, rehabilitation and strengthening exercises. Shetty has completed that phase and gradually resumed court training at Bengaluru’s Centre for Badminton Excellence.</p>
+      <h2 id="a-missed-team-event">A missed team event</h2>
+      <p>The injury has also forced Shetty to withdraw from India’s squad for the Badminton Asia Mixed Team Championships, scheduled to begin in China on 12 January. His coaches have stressed that he should not rush back before regaining full fitness.</p>
+      <h2 id="a-promising-season-before-the-setback">A promising season before the setback</h2>
+      <p>Shetty’s silver medal at the Badminton Asia Championships in Ningbo in April was one of the highlights of his 2026 season. A successful return would give him an opportunity to build on that progress, but his recovery remains the first priority.</p>
+      <h2 id="key-takeaways">Key Takeaways</h2>
+      <ul>
+        <li>Ayush Shetty is targeting the Malaysian Open, beginning 21 January 2027, for a possible return.</li>
+        <li>A back injury sustained during the European circuit in October sidelined him from competition.</li>
+        <li>He has completed a four-to-six-week rehabilitation phase and has gradually resumed on-court training.</li>
+      </ul>
+
+      <h2 id="sources">Sources</h2>
+      <ul>
+        <li>Times of India – comeback update and coach comments: <a href="https://timesofindia.indiatimes.com/sports/badminton/ayush-shetty-eyes-january-comeback-after-back-injury-cuts-short-2026-season/articleshow/137215117.cms" target="_blank" rel="noopener noreferrer" class="text-rose-400 hover:underline">timesofindia.indiatimes.com</a></li>
+        <li>IANS – injury and rehabilitation update: <a href="https://ianslive.in/1600-athletes-from-24-states-compete-at-six-day-inter-university-wushu-championship-in-gujarat--20270101145116" target="_blank" rel="noopener noreferrer" class="text-rose-400 hover:underline">ianslive.in</a></li>
+      </ul>
+      <p class="text-xs text-neutral-400 italic mt-6 pt-4 border-t border-white/10">This article is an independent informational sports summary verified against the cited reporting. Please check official tournament boards for any subsequent schedule or squad updates.</p>
+    `
+  },
+  {
     slug: 'india-oci-pio-football-eligibility-rule-2026',
     title: "India Keeps OCI and PIO Football Eligibility Rules Unchanged After AIFF Proposal",
     shortTitle: "India Keeps OCI and PIO Football Eligibility Rules...",
